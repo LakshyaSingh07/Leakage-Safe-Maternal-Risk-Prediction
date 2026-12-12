@@ -1,0 +1,58 @@
+{
+ "50 random": {
+  "background_records": 50,
+  "global ranking Kendall tau, mean over 45 fold pairs": 0.9259259259259258,
+  "min tau": 0.7333333333333333,
+  "per-record top-3 Jaccard, mean": 0.8571337266470009,
+  "records whose top feature is the same in all 10 models": 0.8539823008849557,
+  "direction agreement for contributions >= 0.02": 0.9938371239911958,
+  "most important feature per fold": [
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS"
+  ],
+  "global importance, mean over folds": {
+   "Age": 0.015,
+   "SystolicBP": 0.0711,
+   "DiastolicBP": 0.0178,
+   "BS": 0.1855,
+   "BodyTemp": 0.0414,
+   "HeartRate": 0.0114
+  }
+ },
+ "40 clinically normal": {
+  "background_records": 40,
+  "global ranking Kendall tau, mean over 45 fold pairs": 0.9525925925925924,
+  "min tau": 0.8666666666666666,
+  "per-record top-3 Jaccard, mean": 0.6578072763028516,
+  "records whose top feature is the same in all 10 models": 0.4424778761061947,
+  "direction agreement for contributions >= 0.02": 0.9790748898678414,
+  "most important feature per fold": [
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS"
+  ],
+  "global importance, mean over folds": {
+   "Age": 0.0139,
+   "SystolicBP": 0.051,
+   "DiastolicBP": 0.0153,
+   "BS": 0.12,
+   "BodyTemp": 0.0365,
+   "HeartRate": 0.0104
+  }
+ }
+}

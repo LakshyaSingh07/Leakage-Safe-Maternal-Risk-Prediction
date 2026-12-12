@@ -1,0 +1,7 @@
+setting,outcome,pooled_test_decisions,only_iss_success,only_reference_success,exact_two_sided_p
+row_level,overall correctness,4520,198,257,0.00648324024846665
+row_level,medium-risk detection,1060,114,49,3.8053085415562225e-07
+row_level,high-risk detection,1120,35,25,0.2450608330229457
+grouped,overall correctness,2260,92,122,0.047180915175987555
+grouped,medium-risk detection,530,45,33,0.21268281985080573
+grouped,high-risk detection,560,13,20,0.296206368599087

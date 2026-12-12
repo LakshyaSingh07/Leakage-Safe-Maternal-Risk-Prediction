@@ -1,0 +1,90 @@
+{
+ "D vs A": {
+  "AUC": {
+   "difference (D - A)": -0.0136,
+   "95% CI": [
+    -0.023,
+    -0.0048
+   ],
+   "p (two-sided)": 0.001
+  },
+  "Accuracy": {
+   "difference (D - A)": 0.0122,
+   "95% CI": [
+    -0.0011,
+    0.0256
+   ],
+   "p (two-sided)": 0.099
+  },
+  "High-risk recall": {
+   "difference (D - A)": 0.0276,
+   "95% CI": [
+    0.0026,
+    0.0525
+   ],
+   "p (two-sided)": 0.031
+  },
+  "F1 (high)": {
+   "difference (D - A)": 0.0196,
+   "95% CI": [
+    0.0004,
+    0.0383
+   ],
+   "p (two-sided)": 0.047
+  },
+  "McNemar (overall correctness)": {
+   "D right, other wrong": 24,
+   "D wrong, other right": 13,
+   "p (exact)": 0.0989
+  },
+  "McNemar (detection of true high-risk)": {
+   "only D detects": 18,
+   "only other detects": 7,
+   "p (exact)": 0.0433
+  }
+ },
+ "D vs B": {
+  "AUC": {
+   "difference (D - B)": -0.007,
+   "95% CI": [
+    -0.0152,
+    0.0005
+   ],
+   "p (two-sided)": 0.069
+  },
+  "Accuracy": {
+   "difference (D - B)": 0.0111,
+   "95% CI": [
+    0.0,
+    0.0222
+   ],
+   "p (two-sided)": 0.067
+  },
+  "High-risk recall": {
+   "difference (D - B)": 0.0126,
+   "95% CI": [
+    -0.0098,
+    0.0343
+   ],
+   "p (two-sided)": 0.31
+  },
+  "F1 (high)": {
+   "difference (D - B)": 0.0142,
+   "95% CI": [
+    -0.0021,
+    0.0307
+   ],
+   "p (two-sided)": 0.087
+  },
+  "McNemar (overall correctness)": {
+   "D right, other wrong": 19,
+   "D wrong, other right": 9,
+   "p (exact)": 0.0872
+  },
+  "McNemar (detection of true high-risk)": {
+   "only D detects": 12,
+   "only other detects": 7,
+   "p (exact)": 0.3593
+  }
+ }
+}

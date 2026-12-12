@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+*.joblib
+notebooks/*.csv
+.DS_Store
+Thumbs.db
+~$*
+# your own results; ours are in reference_results/
+/analysis/results/
+/external_validation/results/
+/improvement/results/
+/clinical_constraints/results/
+/revision_experiments/*/results/
+/reproduction/*.csv
+/results/

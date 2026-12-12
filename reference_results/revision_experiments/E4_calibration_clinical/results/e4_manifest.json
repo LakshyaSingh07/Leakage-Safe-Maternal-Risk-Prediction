@@ -1,0 +1,10 @@
+{
+  "experiment": "E4 calibration and clinical-decision audit",
+  "internal_protocol": "10-fold stratified out-of-fold predictions on 452 exact-unique UCI rows",
+  "related_cohort_protocol": "All cleaned related-cohort records after exact UCI profile removal; not independent external validation",
+  "related_cohort_rows": 900,
+  "internal_rows": 452,
+  "thresholds": "0.05 to 0.40 in 0.01 increments",
+  "fixed_specificity": 0.8,
+  "uci_sha256": "a1f7025719f84715096e0d1f95ae2e56b57809b9b15449e1836c96a7d976ae9b"
+}

@@ -1,0 +1,351 @@
+{
+ "rule": "(fixed before running; not changed afterwards)\n  M replaces W only if BOTH hold:\n   (a) clinical direction: pooled over all clinically abnormal readings (SBP >= 140, DBP >= 90, BS >= 7.8, temperature\n       >= 100.4 F, heart rate > 100, age < 20 or >= 35), the share whose exact SHAP value for P(high) is positive is\n       >= 0.90 for the final M model AND higher than for the final W model;\n   (b) under profile-grouped 10-fold CV on the 452 unique records, neither medium-risk recall nor high-risk recall of M is\n       significantly lower than that of W (two-sided Wilcoxon over folds, p < 0.05 with a lower mean = failure).\n  The external dataset is used once, after the decision, and its result is reported whatever it is.",
+ "monotonicity violations of P(high) (5 features x 300 records x 25-step grids)": 0,
+ "cv_means": [
+  {
+   "protocol": "grouped",
+   "method": "M",
+   "accuracy": 0.7036,
+   "macro_f1": 0.6251,
+   "macro_auc": 0.7953,
+   "low_recall": 0.8803,
+   "mid_recall": 0.2682,
+   "high_recall": 0.7485
+  },
+  {
+   "protocol": "grouped",
+   "method": "W",
+   "accuracy": 0.7236,
+   "macro_f1": 0.6713,
+   "macro_auc": 0.8172,
+   "low_recall": 0.8373,
+   "mid_recall": 0.3909,
+   "high_recall": 0.8015
+  },
+  {
+   "protocol": "row",
+   "method": "M",
+   "accuracy": 0.7258,
+   "macro_f1": 0.6499,
+   "macro_auc": 0.7966,
+   "low_recall": 0.8797,
+   "mid_recall": 0.3009,
+   "high_recall": 0.8038
+  },
+  {
+   "protocol": "row",
+   "method": "W",
+   "accuracy": 0.7257,
+   "macro_f1": 0.6586,
+   "macro_auc": 0.8023,
+   "low_recall": 0.8712,
+   "mid_recall": 0.3118,
+   "high_recall": 0.8121
+  }
+ ],
+ "grouped_M_vs_W": {
+  "accuracy": {
+   "M": 0.703570253880152,
+   "W": 0.7236100598959064,
+   "diff": -0.02003980601575439,
+   "wilcoxon_p": 0.28125
+  },
+  "macro_f1": {
+   "M": 0.6250905929360885,
+   "W": 0.6712575288907725,
+   "diff": -0.04616693595468402,
+   "wilcoxon_p": 0.0546875
+  },
+  "macro_auc": {
+   "M": 0.7952976299077281,
+   "W": 0.8172268909738936,
+   "diff": -0.02192926106616544,
+   "wilcoxon_p": 0.083984375
+  },
+  "mid_recall": {
+   "M": 0.2681818181818182,
+   "W": 0.39090909090909093,
+   "diff": -0.12272727272727274,
+   "wilcoxon_p": 0.03125
+  },
+  "high_recall": {
+   "M": 0.7484848484848485,
+   "W": 0.8015151515151515,
+   "diff": -0.05303030303030298,
+   "wilcoxon_p": 0.1875
+  },
+  "McNemar mid": {
+   "only M": 2,
+   "only W": 15,
+   "exact_p": 0.002349853515625
+  },
+  "McNemar high": {
+   "only M": 2,
+   "only W": 8,
+   "exact_p": 0.109375
+  }
+ },
+ "row_M_vs_W": {
+  "accuracy": {
+   "M": 0.7258454106280193,
+   "W": 0.7257004830917875,
+   "diff": 0.00014492753623185362,
+   "wilcoxon_p": 0.984375
+  },
+  "macro_f1": {
+   "M": 0.6499143409235322,
+   "W": 0.6585647382186014,
+   "diff": -0.008650397295069223,
+   "wilcoxon_p": 0.76953125
+  },
+  "macro_auc": {
+   "M": 0.7966014315179775,
+   "W": 0.802295628455503,
+   "diff": -0.005694196937525486,
+   "wilcoxon_p": 1.0
+  },
+  "mid_recall": {
+   "M": 0.3009090909090909,
+   "W": 0.3118181818181818,
+   "diff": -0.010909090909090924,
+   "wilcoxon_p": 0.875
+  },
+  "high_recall": {
+   "M": 0.8037878787878787,
+   "W": 0.8121212121212121,
+   "diff": -0.008333333333333415,
+   "wilcoxon_p": 0.638671875
+  },
+  "McNemar mid": {
+   "only M": 3,
+   "only W": 4,
+   "exact_p": 1.0
+  },
+  "McNemar high": {
+   "only M": 5,
+   "only W": 6,
+   "exact_p": 1.0
+  }
+ },
+ "explanations_M": {
+  "pooled_share_positive_abnormal": 0.827426810477658,
+  "abnormal_readings": 649,
+  "by_feature": {
+   "Age": {
+    "abnormal": 263,
+    "share_positive": 0.7718631178707225,
+    "spearman": 0.05884156785926826
+   },
+   "SystolicBP": {
+    "abnormal": 43,
+    "share_positive": 1.0,
+    "spearman": 0.3749281462524083
+   },
+   "DiastolicBP": {
+    "abnormal": 112,
+    "share_positive": 1.0,
+    "spearman": 0.9239145259902831
+   },
+   "BS": {
+    "abnormal": 151,
+    "share_positive": 0.6556291390728477,
+    "spearman": 0.9535384123949432
+   },
+   "BodyTemp": {
+    "abnormal": 80,
+    "share_positive": 1.0,
+    "spearman": 0.7161540994147385
+   },
+   "HeartRate": {
+    "abnormal": 0,
+    "share_positive": null,
+    "spearman": 0.9325495001268296
+   }
+  },
+  "safety_rule_cards": 0.09070796460176991,
+  "safety_rule_lines": 41,
+  "faithfulness": {
+   "top1": {
+    "shap_ranked": 0.193827708056034,
+    "random": 0.06255468093703037,
+    "share_top_gt_random": 0.9933628318584071,
+    "wilcoxon_p": 1.0106288437631973e-75
+   },
+   "top2": {
+    "shap_ranked": 0.2370349422331991,
+    "random": 0.1094424366434608,
+    "share_top_gt_random": 0.8694690265486725,
+    "wilcoxon_p": 3.58605172412516e-58
+   },
+   "top3": {
+    "shap_ranked": 0.2547187734281677,
+    "random": 0.1532238269954207,
+    "share_top_gt_random": 0.8561946902654868,
+    "wilcoxon_p": 4.169429325291677e-55
+   }
+  },
+  "global_importance": {
+   "Age": 0.0205,
+   "SystolicBP": 0.1,
+   "DiastolicBP": 0.0234,
+   "BS": 0.1394,
+   "BodyTemp": 0.0617,
+   "HeartRate": 0.0363
+  }
+ },
+ "explanations_W": {
+  "pooled_share_positive_abnormal": 0.5731895223420647,
+  "abnormal_readings": 649,
+  "by_feature": {
+   "Age": {
+    "abnormal": 263,
+    "share_positive": 0.4068441064638783,
+    "spearman": 0.44519935764737467
+   },
+   "SystolicBP": {
+    "abnormal": 43,
+    "share_positive": 1.0,
+    "spearman": 0.1572771568528263
+   },
+   "DiastolicBP": {
+    "abnormal": 112,
+    "share_positive": 0.42857142857142855,
+    "spearman": 0.43210099271482477
+   },
+   "BS": {
+    "abnormal": 151,
+    "share_positive": 0.6225165562913907,
+    "spearman": 0.6334719121263163
+   },
+   "BodyTemp": {
+    "abnormal": 80,
+    "share_positive": 1.0,
+    "spearman": 0.697446537388875
+   },
+   "HeartRate": {
+    "abnormal": 0,
+    "share_positive": null,
+    "spearman": 0.6970272309189026
+   }
+  },
+  "safety_rule_cards": 0.1504424778761062,
+  "safety_rule_lines": 69,
+  "faithfulness": {
+   "top1": {
+    "shap_ranked": 0.21880609855009436,
+    "random": 0.062018546250052646,
+    "share_top_gt_random": 0.9933628318584071,
+    "wilcoxon_p": 1.0447767393442589e-75
+   },
+   "top2": {
+    "shap_ranked": 0.25776676340867866,
+    "random": 0.11187016280502222,
+    "share_top_gt_random": 0.8893805309734514,
+    "wilcoxon_p": 1.5538906074447676e-63
+   },
+   "top3": {
+    "shap_ranked": 0.27349641726076046,
+    "random": 0.15849125097062527,
+    "share_top_gt_random": 0.8938053097345132,
+    "wilcoxon_p": 2.0925350218563187e-63
+   }
+  },
+  "global_importance": {
+   "Age": 0.0145,
+   "SystolicBP": 0.0683,
+   "DiastolicBP": 0.0194,
+   "BS": 0.186,
+   "BodyTemp": 0.0422,
+   "HeartRate": 0.0133
+  }
+ },
+ "stability_M": {
+  "kendall_tau_mean": 0.8844444444444444,
+  "kendall_tau_min": 0.6,
+  "same_first_reason_all_models": 0.7256637168141593
+ },
+ "decision": {
+  "criterion_a_clinical_direction": {
+   "M": 0.827426810477658,
+   "W": 0.5731895223420647,
+   "passed": false
+  },
+  "criterion_b_no_significant_loss": {
+   "mid_recall": {
+    "M": 0.2681818181818182,
+    "W": 0.39090909090909093,
+    "diff": -0.12272727272727274,
+    "wilcoxon_p": 0.03125
+   },
+   "high_recall": {
+    "M": 0.7484848484848485,
+    "W": 0.8015151515151515,
+    "diff": -0.05303030303030298,
+    "wilcoxon_p": 0.1875
+   },
+   "passed": false
+  },
+  "adopt_M": false
+ },
+ "external_n": 900,
+ "external": {
+  "M": {
+   "AUC": 0.8953882960619832,
+   "Accuracy": 0.7888888888888889,
+   "High-risk recall": 0.5979899497487438,
+   "Specificity": 0.9402390438247012,
+   "F1 (high)": 0.7147147147147147
+  },
+  "W": {
+   "AUC": 0.8789490280085688,
+   "Accuracy": 0.8155555555555556,
+   "High-risk recall": 0.6758793969849246,
+   "Specificity": 0.9262948207171314,
+   "F1 (high)": 0.7642045454545454
+  }
+ },
+ "external_M_vs_W": {
+  "AUC": {
+   "diff (M - W)": 0.016439268053414446,
+   "95% CI": [
+    0.0026267931604518125,
+    0.03087979760048588
+   ],
+   "p": 0.011,
+   "holm": 0.011
+  },
+  "Accuracy": {
+   "diff (M - W)": -0.026666666666666727,
+   "95% CI": [
+    -0.0411111111111111,
+    -0.011111111111111072
+   ],
+   "p": 0.002,
+   "holm": 0.004
+  },
+  "High-risk recall": {
+   "diff (M - W)": -0.07788944723618085,
+   "95% CI": [
+    -0.1076942355889725,
+    -0.04690210993389487
+   ],
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "F1 (high)": {
+   "diff (M - W)": -0.04948983073983071,
+   "95% CI": [
+    -0.07197513530498918,
+    -0.025469927531579933
+   ],
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "McNemar high-risk": {
+   "only M": 6,
+   "only W": 37,
+   "p": 1.636124125070637e-06,
+   "holm": 4.908372375211911e-06
+  }
+ }
+}

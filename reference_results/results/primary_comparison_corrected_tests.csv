@@ -1,0 +1,86 @@
+protocol,comparison,metric,reference_mean,comparator_mean,difference,ci_low,ci_high,p,n_resamples
+10 x 10 row-level,reference - Clinical rule A (any criterion: high),accuracy,0.71885507,0.55745411,0.16140097,0.11170633,0.2110956,0.0,100
+10 x 10 row-level,reference - Clinical rule A (any criterion: high),macro_f1,0.65772303,0.4186981,0.23902492,0.18551471,0.29253514,0.0,100
+10 x 10 row-level,reference - Clinical rule A (any criterion: high),macro_auc,0.79730067,0.6507616,0.14653907,0.10864669,0.18443146,0.0,100
+10 x 10 row-level,reference - Clinical rule A (any criterion: high),mid_recall,0.32627273,0.0,0.32627273,0.231522,0.42102346,0.0,100
+10 x 10 row-level,reference - Clinical rule A (any criterion: high),high_recall,0.80454545,0.95530303,-0.15075758,-0.22680833,-0.07470682,0.00015555,100
+10 x 10 row-level,reference - Clinical rule B (count of criteria),accuracy,0.71885507,0.5685942,0.15026087,0.09639235,0.20412939,2.6e-07,100
+10 x 10 row-level,reference - Clinical rule B (count of criteria),macro_f1,0.65772303,0.55111545,0.10660758,0.04746307,0.16575209,0.00054059,100
+10 x 10 row-level,reference - Clinical rule B (count of criteria),macro_auc,0.79730067,0.66523445,0.13206621,0.09127921,0.17285321,0.0,100
+10 x 10 row-level,reference - Clinical rule B (count of criteria),mid_recall,0.32627273,0.39572727,-0.06945455,-0.19684221,0.05793312,0.28195242,100
+10 x 10 row-level,reference - Clinical rule B (count of criteria),high_recall,0.80454545,0.62568182,0.17886364,0.07937344,0.27835384,0.00055787,100
+10 x 10 row-level,reference - Logistic regression,accuracy,0.71885507,0.66841546,0.05043961,0.01473075,0.08614847,0.0060967,100
+10 x 10 row-level,reference - Logistic regression,macro_f1,0.65772303,0.53006006,0.12766296,0.08005625,0.17526968,6.4e-07,100
+10 x 10 row-level,reference - Logistic regression,macro_auc,0.79730067,0.76402193,0.03327874,-0.00405165,0.07060912,0.07999699,100
+10 x 10 row-level,reference - Logistic regression,mid_recall,0.32627273,0.09127273,0.235,0.14084146,0.32915854,3.02e-06,100
+10 x 10 row-level,reference - Logistic regression,high_recall,0.80454545,0.63545455,0.16909091,0.08276013,0.25542169,0.00018408,100
+10 x 10 row-level,"reference - Logistic regression, class-weighted",accuracy,0.71885507,0.58228986,0.13656522,0.08450827,0.18862217,1.05e-06,100
+10 x 10 row-level,"reference - Logistic regression, class-weighted",macro_f1,0.65772303,0.55069167,0.10703136,0.05553286,0.15852985,7.76e-05,100
+10 x 10 row-level,"reference - Logistic regression, class-weighted",macro_auc,0.79730067,0.76234037,0.0349603,-0.00321178,0.07313238,0.07220148,100
+10 x 10 row-level,"reference - Logistic regression, class-weighted",mid_recall,0.32627273,0.34081818,-0.01454545,-0.10998312,0.08089221,0.7629737,100
+10 x 10 row-level,"reference - Logistic regression, class-weighted",high_recall,0.80454545,0.64780303,0.15674242,0.07376915,0.2397157,0.00029961,100
+10 x 10 row-level,reference - Plain stacking,accuracy,0.71885507,0.73166667,-0.01281159,-0.04017526,0.01455207,0.35514613,100
+10 x 10 row-level,reference - Plain stacking,macro_f1,0.65772303,0.63409219,0.02363084,-0.01103892,0.0583006,0.1793163,100
+10 x 10 row-level,reference - Plain stacking,macro_auc,0.79730067,0.79700162,0.00029905,-0.01007662,0.01067472,0.95450951,100
+10 x 10 row-level,reference - Plain stacking,mid_recall,0.32627273,0.20272727,0.12354545,0.04763005,0.19946086,0.00168508,100
+10 x 10 row-level,reference - Plain stacking,high_recall,0.80454545,0.81166667,-0.00712121,-0.02810997,0.01386754,0.50237649,100
+10 x 10 row-level,"reference - Plain stacking, tuned medium-risk threshold",accuracy,0.71885507,0.71621739,0.00263768,-0.02006071,0.02533607,0.8181191,100
+10 x 10 row-level,"reference - Plain stacking, tuned medium-risk threshold",macro_f1,0.65772303,0.65338899,0.00433404,-0.02319805,0.03186612,0.75543092,100
+10 x 10 row-level,"reference - Plain stacking, tuned medium-risk threshold",macro_auc,0.79730067,0.79720487,9.58e-05,-0.01013454,0.01032615,0.98521265,100
+10 x 10 row-level,"reference - Plain stacking, tuned medium-risk threshold",mid_recall,0.32627273,0.33345455,-0.00718182,-0.06453148,0.05016785,0.80427722,100
+10 x 10 row-level,"reference - Plain stacking, tuned medium-risk threshold",high_recall,0.80454545,0.74492424,0.05962121,0.00040947,0.11883296,0.04846658,100
+10 x 10 row-level,reference - Published ensemble,accuracy,0.71885507,0.65131401,0.06754106,0.0272807,0.10780142,0.00122606,100
+10 x 10 row-level,reference - Published ensemble,macro_f1,0.65772303,0.58645772,0.07126531,0.02255496,0.11997565,0.00455701,100
+10 x 10 row-level,reference - Published ensemble,macro_auc,0.79730067,0.77576952,0.02153114,-0.01108612,0.05414841,0.19329097,100
+10 x 10 row-level,reference - Published ensemble,mid_recall,0.32627273,0.25418182,0.07209091,-0.03657085,0.18075267,0.19107431,100
+10 x 10 row-level,reference - Published ensemble,high_recall,0.80454545,0.72325758,0.08128788,0.00525765,0.15731811,0.03638266,100
+5 x 5 profile-grouped,reference - Clinical rule A (any criterion: high),accuracy,0.70537083,0.5575521,0.14781873,0.09416248,0.20147498,7.41e-06,25
+5 x 5 profile-grouped,reference - Clinical rule A (any criterion: high),macro_f1,0.64941733,0.41857909,0.23083824,0.17349018,0.28818629,2e-08,25
+5 x 5 profile-grouped,reference - Clinical rule A (any criterion: high),macro_auc,0.81325841,0.65068488,0.16257353,0.13382435,0.19132271,0.0,25
+5 x 5 profile-grouped,reference - Clinical rule A (any criterion: high),mid_recall,0.33861472,0.0,0.33861472,0.20742378,0.46980565,1.82e-05,25
+5 x 5 profile-grouped,reference - Clinical rule A (any criterion: high),high_recall,0.79596838,0.95509881,-0.15913043,-0.21915556,-0.09910531,1.266e-05,25
+5 x 5 profile-grouped,reference - Clinical rule B (count of criteria),accuracy,0.70537083,0.56867386,0.13669697,0.07080088,0.20259306,0.00025821,25
+5 x 5 profile-grouped,reference - Clinical rule B (count of criteria),macro_f1,0.64941733,0.55261736,0.09679997,0.02925242,0.16434752,0.00686035,25
+5 x 5 profile-grouped,reference - Clinical rule B (count of criteria),macro_auc,0.81325841,0.66512887,0.14812954,0.11027639,0.18598269,3e-08,25
+5 x 5 profile-grouped,reference - Clinical rule B (count of criteria),mid_recall,0.33861472,0.39593074,-0.05731602,-0.22337273,0.10874069,0.48310197,25
+5 x 5 profile-grouped,reference - Clinical rule B (count of criteria),high_recall,0.79596838,0.62505929,0.17090909,0.0641741,0.27764408,0.00297674,25
+5 x 5 profile-grouped,reference - Logistic regression,accuracy,0.70537083,0.6673122,0.03805863,-0.00089365,0.07701091,0.05506523,25
+5 x 5 profile-grouped,reference - Logistic regression,macro_f1,0.64941733,0.52798478,0.12143255,0.07060397,0.17226112,4.954e-05,25
+5 x 5 profile-grouped,reference - Logistic regression,macro_auc,0.81325841,0.76511236,0.04814605,0.0213877,0.07490439,0.00108297,25
+5 x 5 profile-grouped,reference - Logistic regression,mid_recall,0.33861472,0.08554113,0.25307359,0.12680224,0.37934494,0.00037301,25
+5 x 5 profile-grouped,reference - Logistic regression,high_recall,0.79596838,0.63565217,0.16031621,0.07081644,0.24981597,0.00112887,25
+5 x 5 profile-grouped,"reference - Logistic regression, class-weighted",accuracy,0.70537083,0.5880695,0.11730133,0.07238716,0.16221551,1.552e-05,25
+5 x 5 profile-grouped,"reference - Logistic regression, class-weighted",macro_f1,0.64941733,0.55624256,0.09317477,0.04393293,0.14241661,0.00066917,25
+5 x 5 profile-grouped,"reference - Logistic regression, class-weighted",macro_auc,0.81325841,0.76323282,0.05002559,0.02494038,0.0751108,0.000393,25
+5 x 5 profile-grouped,"reference - Logistic regression, class-weighted",mid_recall,0.33861472,0.34952381,-0.01090909,-0.14835055,0.12653237,0.87124691,25
+5 x 5 profile-grouped,"reference - Logistic regression, class-weighted",high_recall,0.79596838,0.65146245,0.14450593,0.06375612,0.22525574,0.00113879,25
+5 x 5 profile-grouped,reference - Plain stacking,accuracy,0.70537083,0.72751207,-0.02214124,-0.04776923,0.00348674,0.08722395,25
+5 x 5 profile-grouped,reference - Plain stacking,macro_f1,0.64941733,0.63708399,0.01233334,-0.0185124,0.04317908,0.41736966,25
+5 x 5 profile-grouped,reference - Plain stacking,macro_auc,0.81325841,0.81622818,-0.00296977,-0.01371349,0.00777395,0.57364129,25
+5 x 5 profile-grouped,reference - Plain stacking,mid_recall,0.33861472,0.21948052,0.1191342,0.02348097,0.21478743,0.01678324,25
+5 x 5 profile-grouped,reference - Plain stacking,high_recall,0.79596838,0.79952569,-0.00355731,-0.01724547,0.01013084,0.59663921,25
+5 x 5 profile-grouped,"reference - Plain stacking, tuned medium-risk threshold",accuracy,0.70537083,0.70984057,-0.00446974,-0.03651314,0.02757367,0.77589976,25
+5 x 5 profile-grouped,"reference - Plain stacking, tuned medium-risk threshold",macro_f1,0.64941733,0.66134287,-0.01192554,-0.04202631,0.01817522,0.42157787,25
+5 x 5 profile-grouped,"reference - Plain stacking, tuned medium-risk threshold",macro_auc,0.81325841,0.81627203,-0.00301362,-0.01378165,0.00775441,0.56890194,25
+5 x 5 profile-grouped,"reference - Plain stacking, tuned medium-risk threshold",mid_recall,0.33861472,0.39341991,-0.05480519,-0.13022189,0.0206115,0.14669895,25
+5 x 5 profile-grouped,"reference - Plain stacking, tuned medium-risk threshold",high_recall,0.79596838,0.7286166,0.06735178,0.00766655,0.12703701,0.02860367,25
+5 x 5 profile-grouped,reference - Published ensemble,accuracy,0.70537083,0.7186616,-0.01329078,-0.04410034,0.01751879,0.38212495,25
+5 x 5 profile-grouped,reference - Published ensemble,macro_f1,0.64941733,0.63893321,0.01048411,-0.02899359,0.04996182,0.58867835,25
+5 x 5 profile-grouped,reference - Published ensemble,macro_auc,0.81325841,0.81609894,-0.00284053,-0.02141016,0.01572911,0.75495401,25
+5 x 5 profile-grouped,reference - Published ensemble,mid_recall,0.33861472,0.26675325,0.07186147,-0.00834133,0.15206428,0.07677685,25
+5 x 5 profile-grouped,reference - Published ensemble,high_recall,0.79596838,0.76205534,0.03391304,-0.03187889,0.09970498,0.29798169,25
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Plain stacking,accuracy,0.6696828,0.67594849,-0.00626569,-0.02949605,0.01696467,0.57212191,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Plain stacking,macro_f1,0.66421451,0.66595404,-0.00173954,-0.02607502,0.02259594,0.8803397,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Plain stacking,macro_auc,0.82753211,0.82854927,-0.00101716,-0.00776661,0.0057323,0.75130287,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Plain stacking,mid_recall,0.42969732,0.40576928,0.02392804,-0.03454762,0.0824037,0.39495139,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Plain stacking,high_recall,0.83485971,0.81028058,0.02457912,-0.02140156,0.07055981,0.27080542,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Published ensemble,accuracy,0.6696828,0.65289177,0.01679104,-0.01374864,0.04733072,0.2579605,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Published ensemble,macro_f1,0.66421451,0.62756969,0.03664482,-0.00151132,0.07480096,0.05851207,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Published ensemble,macro_auc,0.82753211,0.82180206,0.00573005,-0.01954246,0.03100256,0.63428631,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Published ensemble,mid_recall,0.42969732,0.28388805,0.14580928,0.03899933,0.25261923,0.01101708,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - Published ensemble,high_recall,0.83485971,0.8250954,0.00976431,-0.05290441,0.07243303,0.74320021,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - XGBoost of Garg et al.,accuracy,0.6696828,0.65915586,0.01052695,-0.02567656,0.04673046,0.54289033,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - XGBoost of Garg et al.,macro_f1,0.66421451,0.64133506,0.02287945,-0.02713729,0.07289618,0.3431937,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - XGBoost of Garg et al.,macro_auc,0.82753211,0.84368248,-0.01615037,-0.04434716,0.01204643,0.23951991,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - XGBoost of Garg et al.,mid_recall,0.42969732,0.33988347,0.08981385,-0.0485612,0.22818891,0.18561297,15
+"Garg et al., 3 x 5 grouped, 1,014 rows",reference - XGBoost of Garg et al.,high_recall,0.83485971,0.81402918,0.02083053,-0.06121954,0.10288059,0.5946583,15

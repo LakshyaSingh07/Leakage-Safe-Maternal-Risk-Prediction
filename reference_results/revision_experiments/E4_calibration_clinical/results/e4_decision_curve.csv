@@ -1,0 +1,217 @@
+threshold,strategy,net_benefit,true_positives,false_positives,method
+0.05,model,0.45505356311131806,218,234,Reference class-weighted stack
+0.05,treat all,0.45505356311131806,218,234,Reference class-weighted stack
+0.05,treat none,0.0,0,0,Reference class-weighted stack
+0.06,model,0.44925626059122575,218,234,Reference class-weighted stack
+0.06,treat all,0.44925626059122575,218,234,Reference class-weighted stack
+0.06,treat none,0.0,0,0,Reference class-weighted stack
+0.07,model,0.4433342848986582,218,234,Reference class-weighted stack
+0.07,treat all,0.4433342848986582,218,234,Reference class-weighted stack
+0.07,treat none,0.0,0,0,Reference class-weighted stack
+0.08,model,0.43728357060407846,218,234,Reference class-weighted stack
+0.08,treat all,0.43728357060407846,218,234,Reference class-weighted stack
+0.08,treat none,0.0,0,0,Reference class-weighted stack
+0.09,model,0.43109987357774965,218,234,Reference class-weighted stack
+0.09,treat all,0.43109987357774965,218,234,Reference class-weighted stack
+0.09,treat none,0.0,0,0,Reference class-weighted stack
+0.1,model,0.4247787610619469,218,234,Reference class-weighted stack
+0.1,treat all,0.4247787610619469,218,234,Reference class-weighted stack
+0.1,treat none,0.0,0,0,Reference class-weighted stack
+0.11,model,0.4183156010738789,218,234,Reference class-weighted stack
+0.11,treat all,0.4183156010738789,218,234,Reference class-weighted stack
+0.11,treat none,0.0,0,0,Reference class-weighted stack
+0.12,model,0.41170555108608203,218,234,Reference class-weighted stack
+0.12,treat all,0.41170555108608203,218,234,Reference class-weighted stack
+0.12,treat none,0.0,0,0,Reference class-weighted stack
+0.13,model,0.40494354592615195,218,234,Reference class-weighted stack
+0.13,treat all,0.40494354592615195,218,234,Reference class-weighted stack
+0.13,treat none,0.0,0,0,Reference class-weighted stack
+0.14,model,0.39802428483227,218,234,Reference class-weighted stack
+0.14,treat all,0.39802428483227,218,234,Reference class-weighted stack
+0.14,treat none,0.0,0,0,Reference class-weighted stack
+0.15,model,0.3909422175950026,218,234,Reference class-weighted stack
+0.15,treat all,0.3909422175950026,218,234,Reference class-weighted stack
+0.15,treat none,0.0,0,0,Reference class-weighted stack
+0.16,model,0.38369152970922876,218,234,Reference class-weighted stack
+0.16,treat all,0.38369152970922876,218,234,Reference class-weighted stack
+0.16,treat none,0.0,0,0,Reference class-weighted stack
+0.17,model,0.37626612645271346,218,234,Reference class-weighted stack
+0.17,treat all,0.37626612645271346,218,234,Reference class-weighted stack
+0.17,treat none,0.0,0,0,Reference class-weighted stack
+0.18,model,0.3686596157996978,218,234,Reference class-weighted stack
+0.18,treat all,0.3686596157996978,218,234,Reference class-weighted stack
+0.18,treat none,0.0,0,0,Reference class-weighted stack
+0.19,model,0.36086529006882984,218,234,Reference class-weighted stack
+0.19,treat all,0.36086529006882984,218,234,Reference class-weighted stack
+0.19,treat none,0.0,0,0,Reference class-weighted stack
+0.2,model,0.35287610619469023,218,234,Reference class-weighted stack
+0.2,treat all,0.35287610619469023,218,234,Reference class-weighted stack
+0.2,treat none,0.0,0,0,Reference class-weighted stack
+0.21,model,0.34468466450095214,218,234,Reference class-weighted stack
+0.21,treat all,0.34468466450095214,218,234,Reference class-weighted stack
+0.21,treat none,0.0,0,0,Reference class-weighted stack
+0.22,model,0.33628318584070793,218,234,Reference class-weighted stack
+0.22,treat all,0.33628318584070793,218,234,Reference class-weighted stack
+0.22,treat none,0.0,0,0,Reference class-weighted stack
+0.23,model,0.32766348695552233,218,234,Reference class-weighted stack
+0.23,treat all,0.32766348695552233,218,234,Reference class-weighted stack
+0.23,treat none,0.0,0,0,Reference class-weighted stack
+0.24,model,0.31881695388914766,218,234,Reference class-weighted stack
+0.24,treat all,0.31881695388914766,218,234,Reference class-weighted stack
+0.24,treat none,0.0,0,0,Reference class-weighted stack
+0.25,model,0.30973451327433627,218,234,Reference class-weighted stack
+0.25,treat all,0.30973451327433627,218,234,Reference class-weighted stack
+0.25,treat none,0.0,0,0,Reference class-weighted stack
+0.26,model,0.300406601291557,218,234,Reference class-weighted stack
+0.26,treat all,0.300406601291557,218,234,Reference class-weighted stack
+0.26,treat none,0.0,0,0,Reference class-weighted stack
+0.27,model,0.29082313007637284,218,234,Reference class-weighted stack
+0.27,treat all,0.29082313007637284,218,234,Reference class-weighted stack
+0.27,treat none,0.0,0,0,Reference class-weighted stack
+0.28,model,0.28097345132743357,218,234,Reference class-weighted stack
+0.28,treat all,0.28097345132743357,218,234,Reference class-weighted stack
+0.28,treat none,0.0,0,0,Reference class-weighted stack
+0.29,model,0.26863392745855663,217,234,Reference class-weighted stack
+0.29,treat all,0.27084631683908755,218,234,Reference class-weighted stack
+0.29,treat none,0.0,0,0,Reference class-weighted stack
+0.3,model,0.2582174462705436,217,234,Reference class-weighted stack
+0.3,treat all,0.2604298356510745,218,234,Reference class-weighted stack
+0.3,treat none,0.0,0,0,Reference class-weighted stack
+0.31,model,0.24749903809157367,217,234,Reference class-weighted stack
+0.31,treat all,0.2497114274721046,218,234,Reference class-weighted stack
+0.31,treat none,0.0,0,0,Reference class-weighted stack
+0.32,model,0.23529411764705885,216,233,Reference class-weighted stack
+0.32,treat all,0.23867777199375317,218,234,Reference class-weighted stack
+0.32,treat none,0.0,0,0,Reference class-weighted stack
+0.33,model,0.2217672698454629,215,233,Reference class-weighted stack
+0.33,treat all,0.22731475366530174,218,234,Reference class-weighted stack
+0.33,treat none,0.0,0,0,Reference class-weighted stack
+0.34,model,0.21124966478948776,215,232,Reference class-weighted stack
+0.34,treat all,0.2156074014481093,218,234,Reference class-weighted stack
+0.34,treat none,0.0,0,0,Reference class-weighted stack
+0.35,model,0.20302927161334244,214,227,Reference class-weighted stack
+0.35,treat all,0.20353982300884954,218,234,Reference class-weighted stack
+0.35,treat none,0.0,0,0,Reference class-weighted stack
+0.36,model,0.20340154867256638,214,217,Reference class-weighted stack
+0.36,treat all,0.19109513274336276,218,234,Reference class-weighted stack
+0.36,treat none,0.0,0,0,Reference class-weighted stack
+0.37,model,0.1921267031886501,209,208,Reference class-weighted stack
+0.37,treat all,0.17825537294563837,218,234,Reference class-weighted stack
+0.37,treat none,0.0,0,0,Reference class-weighted stack
+0.38,model,0.19947188124464743,206,189,Reference class-weighted stack
+0.38,treat all,0.1650014273479874,218,234,Reference class-weighted stack
+0.38,treat none,0.0,0,0,Reference class-weighted stack
+0.39,model,0.20078340345277815,202,174,Reference class-weighted stack
+0.39,treat all,0.15131292615697078,218,234,Reference class-weighted stack
+0.39,treat none,0.0,0,0,Reference class-weighted stack
+0.4,model,0.21386430678466073,194,146,Reference class-weighted stack
+0.4,treat all,0.1371681415929203,218,234,Reference class-weighted stack
+0.4,treat none,0.0,0,0,Reference class-weighted stack
+0.05,model,0.45505356311131806,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.05,treat all,0.45505356311131806,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.05,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.06,model,0.44925626059122575,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.06,treat all,0.44925626059122575,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.06,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.07,model,0.4433342848986582,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.07,treat all,0.4433342848986582,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.07,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.08,model,0.43728357060407846,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.08,treat all,0.43728357060407846,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.08,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.09,model,0.43109987357774965,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.09,treat all,0.43109987357774965,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.09,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.1,model,0.4247787610619469,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.1,treat all,0.4247787610619469,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.1,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.11,model,0.4183156010738789,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.11,treat all,0.4183156010738789,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.11,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.12,model,0.41170555108608203,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.12,treat all,0.41170555108608203,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.12,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.13,model,0.40527413284508185,218,233,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.13,treat all,0.40494354592615195,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.13,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.14,model,0.39946491047540644,218,230,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.14,treat all,0.39802428483227,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.14,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.15,model,0.3928943258719417,218,229,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.15,treat all,0.3909422175950026,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.15,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.16,model,0.3835861778339655,217,229,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.16,treat all,0.38369152970922876,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.16,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.17,model,0.37240110886021965,214,223,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.17,treat all,0.37626612645271346,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.17,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.18,model,0.36439671918843086,213,220,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.18,treat all,0.3686596157996978,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.18,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.19,model,0.3566590189009068,210,208,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.19,treat all,0.36086529006882984,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.19,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.2,model,0.35398230088495575,209,196,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.2,treat all,0.35287610619469023,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.2,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.21,model,0.35241402486837686,209,187,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.21,treat all,0.34468466450095214,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.21,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.22,model,0.34847969140004537,208,179,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.22,treat all,0.33628318584070793,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.22,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.23,model,0.3405355706240662,205,171,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.23,treat all,0.32766348695552233,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.23,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.24,model,0.32929669306008386,200,162,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.24,treat all,0.31881695388914766,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.24,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.25,model,0.3237463126843658,197,152,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.25,treat all,0.30973451327433627,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.25,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.26,model,0.3202583114087539,195,143,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.26,treat all,0.300406601291557,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.26,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.27,model,0.31955388531943263,194,134,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.27,treat all,0.29082313007637284,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.27,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.28,model,0.3163716814159292,192,126,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.28,treat all,0.28097345132743357,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.28,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.29,model,0.31322447962108935,191,121,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.29,treat all,0.27084631683908755,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.29,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.3,model,0.31700379266750944,190,109,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.3,treat all,0.2604298356510745,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.3,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.31,model,0.31499294600487365,190,106,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.31,treat all,0.2497114274721046,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.31,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.32,model,0.3086933888599687,188,103,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.32,treat all,0.23867777199375317,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.32,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.33,model,0.30689472989037114,186,96,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.33,treat all,0.22731475366530174,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.33,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.34,model,0.3043711450791097,186,94,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.34,treat all,0.2156074014481093,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.34,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.35,model,0.29969366916269574,185,92,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.35,treat all,0.20353982300884954,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.35,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.36,model,0.30226769911504425,185,86,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.36,treat all,0.19109513274336276,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.36,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.37,model,0.2970220536592218,183,83,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.37,treat all,0.17825537294563837,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.37,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.38,model,0.29196403083071654,181,80,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.38,treat all,0.1650014273479874,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.38,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.39,model,0.2893152473523865,180,77,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.39,treat all,0.15131292615697078,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.39,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.4,model,0.2868731563421829,179,74,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.4,treat all,0.1371681415929203,218,234,"ISS: tuned, engineered, six-model, conflicts removed from training"
+0.4,treat none,0.0,0,0,"ISS: tuned, engineered, six-model, conflicts removed from training"

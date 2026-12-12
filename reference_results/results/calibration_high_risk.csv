@@ -1,0 +1,5 @@
+setting,method,n,event_prevalence,brier_score,calibration_intercept,calibration_slope,calibration_in_the_large,mean_predicted_p_high
+Internal OOF (n = 452),Class-weighted reference,452,0.24778761,0.08283651,-0.19816376,1.17161352,-0.26602923,0.27462445
+Internal OOF (n = 452),ISS,452,0.24778761,0.07964309,-0.12629294,0.9687649,-0.11075703,0.25629659
+Related cohort (n = 900),Class-weighted reference,900,0.44222222,0.15065003,0.85320823,0.91258624,0.98615884,0.33270405
+Related cohort (n = 900),ISS,900,0.44222222,0.16588672,0.62298885,0.62917717,1.28844244,0.32971232

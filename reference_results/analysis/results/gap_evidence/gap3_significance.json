@@ -1,0 +1,202 @@
+{
+ "fold_means": {
+  "A": {
+   "mid_recall": 0.21454545454545454,
+   "high_recall": 0.7325757575757577,
+   "macro_f1": 0.5763232519895283,
+   "accuracy": 0.6528019323671498
+  },
+  "S": {
+   "mid_recall": 0.18,
+   "high_recall": 0.8121212121212121,
+   "macro_f1": 0.6271582249894878,
+   "accuracy": 0.7278260869565217
+  },
+  "W": {
+   "mid_recall": 0.3118181818181818,
+   "high_recall": 0.8121212121212121,
+   "macro_f1": 0.6585647382186014,
+   "accuracy": 0.7257004830917875
+  }
+ },
+ "W vs S (true stacking)": {
+  "mid_recall": {
+   "W": 0.3113207547169811,
+   "S": 0.1792452830188679,
+   "pooled diff": 0.1320754716981132,
+   "bootstrap 95% CI": [
+    0.06998267326732674,
+    0.19999999999999998
+   ],
+   "bootstrap p": 0.0,
+   "wilcoxon p (10 folds)": 0.0078125,
+   "folds W better / equal / worse": [
+    8,
+    2,
+    0
+   ]
+  },
+  "high_recall": {
+   "W": 0.8125,
+   "S": 0.8125,
+   "pooled diff": 0.0,
+   "bootstrap 95% CI": [
+    0.0,
+    0.0
+   ],
+   "bootstrap p": 1.0,
+   "wilcoxon p (10 folds)": 1.0,
+   "folds W better / equal / worse": [
+    0,
+    10,
+    0
+   ]
+  },
+  "macro_f1": {
+   "W": 0.6618604854199406,
+   "S": 0.6282808355280046,
+   "pooled diff": 0.03357964989193596,
+   "bootstrap 95% CI": [
+    0.0050273037511998,
+    0.06406455109052271
+   ],
+   "bootstrap p": 0.021,
+   "wilcoxon p (10 folds)": 0.037109375,
+   "folds W better / equal / worse": [
+    8,
+    0,
+    2
+   ]
+  },
+  "accuracy": {
+   "W": 0.7256637168141593,
+   "S": 0.7278761061946902,
+   "pooled diff": -0.0022123893805309214,
+   "bootstrap 95% CI": [
+    -0.02433628318584069,
+    0.022123893805309658
+   ],
+   "bootstrap p": 0.958,
+   "wilcoxon p (10 folds)": 0.8984375,
+   "folds W better / equal / worse": [
+    3,
+    1,
+    6
+   ]
+  },
+  "McNemar on true mid-risk records": {
+   "n": 106,
+   "only W detects": 14,
+   "only S detects": 0,
+   "exact p": 0.0001220703125
+  },
+  "McNemar on true high-risk records": {
+   "n": 112,
+   "only W detects": 0,
+   "only S detects": 0,
+   "exact p": 1.0
+  }
+ },
+ "W vs A (authors' ensemble (clean data))": {
+  "mid_recall": {
+   "W": 0.3113207547169811,
+   "A": 0.2169811320754717,
+   "pooled diff": 0.09433962264150941,
+   "bootstrap 95% CI": [
+    0.009431758067360251,
+    0.1862879767291531
+   ],
+   "bootstrap p": 0.042,
+   "wilcoxon p (10 folds)": 0.107421875,
+   "folds W better / equal / worse": [
+    8,
+    0,
+    2
+   ]
+  },
+  "high_recall": {
+   "W": 0.8125,
+   "A": 0.7321428571428571,
+   "pooled diff": 0.0803571428571429,
+   "bootstrap 95% CI": [
+    0.020807549504950534,
+    0.14288931788931775
+   ],
+   "bootstrap p": 0.002,
+   "wilcoxon p (10 folds)": 0.0625,
+   "folds W better / equal / worse": [
+    7,
+    2,
+    1
+   ]
+  },
+  "macro_f1": {
+   "W": 0.6618604854199406,
+   "A": 0.5838286638286638,
+   "pooled diff": 0.07803182159127675,
+   "bootstrap 95% CI": [
+    0.036768727397364,
+    0.12089391335928897
+   ],
+   "bootstrap p": 0.001,
+   "wilcoxon p (10 folds)": 0.001953125,
+   "folds W better / equal / worse": [
+    10,
+    0,
+    0
+   ]
+  },
+  "accuracy": {
+   "W": 0.7256637168141593,
+   "A": 0.6526548672566371,
+   "pooled diff": 0.07300884955752218,
+   "bootstrap 95% CI": [
+    0.03755530973451328,
+    0.11283185840707965
+   ],
+   "bootstrap p": 0.0,
+   "wilcoxon p (10 folds)": 0.001953125,
+   "folds W better / equal / worse": [
+    10,
+    0,
+    0
+   ]
+  },
+  "McNemar on true mid-risk records": {
+   "n": 106,
+   "only W detects": 17,
+   "only A detects": 7,
+   "exact p": 0.06391465663909912
+  },
+  "McNemar on true high-risk records": {
+   "n": 112,
+   "only W detects": 11,
+   "only A detects": 2,
+   "exact p": 0.0224609375
+  }
+ },
+ "true mid-risk predicted as [low, mid, high]": {
+  "authors' ensemble (clean data)": [
+   62,
+   23,
+   21
+  ],
+  "true stacking": [
+   66,
+   19,
+   21
+  ],
+  "class-weighted stacking": [
+   52,
+   33,
+   21
+  ]
+ },
+ "label overlap": {
+  "records in conflicting groups": 71,
+  "conflicting vital-sign groups": 35,
+  "of which mid-risk": 30,
+  "accuracy ceiling of any model": 0.9203539823008849,
+  "mid-risk records": 106
+ }
+}

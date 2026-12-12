@@ -1,0 +1,34 @@
+{
+  "experiment": "E1 controlled ablation",
+  "seed": 11,
+  "outer_cv": "StratifiedKFold(n_splits=10, shuffle=True, random_state=11)",
+  "inner_cv": "StratifiedKFold(n_splits=5, shuffle=True, random_state=11)",
+  "n_random_search_iterations": 15,
+  "dataset_rows_after_exact_deduplication": 452,
+  "conflicting_label_rows": 71,
+  "conflict_handling": "Removed from outer-training folds only; all held-out test records retained.",
+  "dataset_sha256": "a1f7025719f84715096e0d1f95ae2e56b57809b9b15449e1836c96a7d976ae9b",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "catboost": "1.2.10",
+    "shap": "0.53.0",
+    "statsmodels": "0.15.0"
+  },
+  "methods": [
+    "Reference stack: authors settings, raw",
+    "Nested tuning only: original 3 learners, raw",
+    "Engineered features only: authors 3 learners",
+    "Six-model stack only: authors settings, raw",
+    "Sigmoid calibration only: reference stack",
+    "Conflict removal only: authors 3 learners, raw",
+    "Sequential: nested tuning + engineered features",
+    "Sequential: tuning + engineered features + 6 models",
+    "ISS: tuning + engineered + 6 models + conflict removal"
+  ]
+}

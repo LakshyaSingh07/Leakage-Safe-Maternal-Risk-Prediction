@@ -1,0 +1,7 @@
+setting,method,target,n,event_prevalence,brier_score,calibration_intercept,calibration_slope
+internal_oof,Reference class-weighted stack,high_vs_not_high,452,0.24778761061946902,0.08283651405584438,-0.19816375946030365,1.1716135167820934
+internal_oof,Reference class-weighted stack,medium_or_high_vs_low,452,0.4823008849557522,0.17091109531282242,-0.7806342396607814,1.1646524640183045
+internal_oof,"ISS: tuned, engineered, six-model, conflicts removed from training",high_vs_not_high,452,0.24778761061946902,0.07964308949392844,-0.12629293888809834,0.968764901901983
+internal_oof,"ISS: tuned, engineered, six-model, conflicts removed from training",medium_or_high_vs_low,452,0.4823008849557522,0.15997592172792255,-0.5835444911146784,0.8280754490709371
+related_cohort,Reference class-weighted stack,high_vs_not_high,900,0.44222222222222224,0.1506500290719567,0.8532082281943933,0.9125862367663928
+related_cohort,"ISS: tuned, engineered, six-model, conflicts removed from training",high_vs_not_high,900,0.44222222222222224,0.16588672460197168,0.6229888520080228,0.6291771723859058

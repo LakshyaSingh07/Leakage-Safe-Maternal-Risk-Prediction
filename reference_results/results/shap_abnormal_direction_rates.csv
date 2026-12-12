@@ -1,0 +1,25 @@
+background,feature,abnormal_readings,pushes_toward_high,share
+50 random,Age,263,107,0.40684411
+50 random,SystolicBP,43,43,1.0
+50 random,DiastolicBP,112,48,0.42857143
+50 random,BS,151,94,0.62251656
+50 random,BodyTemp,80,80,1.0
+50 random,HeartRate,0,0,
+100 random,Age,263,100,0.38022814
+100 random,SystolicBP,43,43,1.0
+100 random,DiastolicBP,112,47,0.41964286
+100 random,BS,151,94,0.62251656
+100 random,BodyTemp,80,80,1.0
+100 random,HeartRate,0,0,
+All 452,Age,263,110,0.41825095
+All 452,SystolicBP,43,43,1.0
+All 452,DiastolicBP,112,48,0.42857143
+All 452,BS,151,96,0.63576159
+All 452,BodyTemp,80,80,1.0
+All 452,HeartRate,0,0,
+40 clinically normal,Age,263,143,0.54372624
+40 clinically normal,SystolicBP,43,43,1.0
+40 clinically normal,DiastolicBP,112,83,0.74107143
+40 clinically normal,BS,151,123,0.81456954
+40 clinically normal,BodyTemp,80,80,1.0
+40 clinically normal,HeartRate,0,0,

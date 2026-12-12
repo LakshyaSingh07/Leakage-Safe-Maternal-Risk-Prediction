@@ -1,0 +1,22 @@
+{
+  "experiment": "E5 SHAP background sensitivity and related-cohort near-duplicate audit",
+  "reference_model": "proposed/model/babybloom_risk_model.joblib",
+  "exact_shap": "P(high), six features, all 64 coalitions",
+  "backgrounds": {
+    "sample_50": 50,
+    "sample_100": 100,
+    "all_452": 452,
+    "clinically_normal_40": 40
+  },
+  "faithfulness": "Top-k features compared with 50 random draws per record; sample_50 background.",
+  "near_duplicate_tolerances": {
+    "Age": 1.0,
+    "SystolicBP": 2.0,
+    "DiastolicBP": 2.0,
+    "BS": 1.0,
+    "BodyTemp": 1.0,
+    "HeartRate": 2.0
+  },
+  "related_cohort_language": "related cohort only; not independent external validation",
+  "uci_sha256": "a1f7025719f84715096e0d1f95ae2e56b57809b9b15449e1836c96a7d976ae9b"
+}

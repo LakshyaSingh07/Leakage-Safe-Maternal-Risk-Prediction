@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Duplicate Leakage, Class-Weighted Stacking and Safe Explanations for Maternal Risk Prediction from Vital Signs: A Reproduction Study: code and results"
+type: software
+authors:
+  - family-names: Singh
+    given-names: Lakshya
+    affiliation: Galgotias University
+  - family-names: Bhaskar
+    given-names: Bhuwan
+    affiliation: Galgotias University
+  - family-names: Tiwari
+    given-names: Dinesh
+    affiliation: Galgotias University
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/LakshyaSingh07/Leakage-Safe-Maternal-Risk-Prediction"

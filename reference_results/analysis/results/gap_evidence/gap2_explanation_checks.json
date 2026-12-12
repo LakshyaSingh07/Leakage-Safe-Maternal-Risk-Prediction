@@ -1,0 +1,188 @@
+{
+ "stability (10 fold models, 452 records)": {
+  "global importance per fold (mean |SHAP|)": [
+   {
+    "Age": 0.0167,
+    "SystolicBP": 0.0626,
+    "DiastolicBP": 0.0179,
+    "BS": 0.191,
+    "BodyTemp": 0.0381,
+    "HeartRate": 0.0104
+   },
+   {
+    "Age": 0.0137,
+    "SystolicBP": 0.0725,
+    "DiastolicBP": 0.0197,
+    "BS": 0.1826,
+    "BodyTemp": 0.0461,
+    "HeartRate": 0.0085
+   },
+   {
+    "Age": 0.0121,
+    "SystolicBP": 0.0721,
+    "DiastolicBP": 0.02,
+    "BS": 0.1927,
+    "BodyTemp": 0.0318,
+    "HeartRate": 0.0105
+   },
+   {
+    "Age": 0.0139,
+    "SystolicBP": 0.071,
+    "DiastolicBP": 0.0188,
+    "BS": 0.1836,
+    "BodyTemp": 0.0474,
+    "HeartRate": 0.0096
+   },
+   {
+    "Age": 0.0138,
+    "SystolicBP": 0.0717,
+    "DiastolicBP": 0.0166,
+    "BS": 0.193,
+    "BodyTemp": 0.033,
+    "HeartRate": 0.0143
+   },
+   {
+    "Age": 0.0131,
+    "SystolicBP": 0.0757,
+    "DiastolicBP": 0.0184,
+    "BS": 0.1822,
+    "BodyTemp": 0.0462,
+    "HeartRate": 0.011
+   },
+   {
+    "Age": 0.0157,
+    "SystolicBP": 0.0739,
+    "DiastolicBP": 0.0141,
+    "BS": 0.1785,
+    "BodyTemp": 0.041,
+    "HeartRate": 0.0134
+   },
+   {
+    "Age": 0.0189,
+    "SystolicBP": 0.0776,
+    "DiastolicBP": 0.0165,
+    "BS": 0.1931,
+    "BodyTemp": 0.0462,
+    "HeartRate": 0.0131
+   },
+   {
+    "Age": 0.0184,
+    "SystolicBP": 0.0617,
+    "DiastolicBP": 0.019,
+    "BS": 0.1807,
+    "BodyTemp": 0.0355,
+    "HeartRate": 0.0126
+   },
+   {
+    "Age": 0.0139,
+    "SystolicBP": 0.0725,
+    "DiastolicBP": 0.0168,
+    "BS": 0.1775,
+    "BodyTemp": 0.0484,
+    "HeartRate": 0.0109
+   }
+  ],
+  "most important feature in each fold": [
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS"
+  ],
+  "global ranking Kendall tau, mean over 45 fold pairs": 0.9259259259259258,
+  "min tau": 0.7333333333333333,
+  "per-record top-3 Jaccard, mean": 0.8571337266470009,
+  "records whose top feature is the same in all 10 models": 0.8539823008849557,
+  "direction agreement for contributions >= 0.02": 0.9938371239911958
+ },
+ "additivity check: max |base + sum(SHAP) - P(high)|": 1.2212453270876722e-15,
+ "clinical consistency (final model)": {
+  "Age": {
+   "abnormal records": 263,
+   "abnormal -> SHAP pushes toward high (share)": 0.4068441064638783,
+   "normal -> mean SHAP": 0.0014523165705104995,
+   "abnormal -> mean SHAP": -0.002136809173694591,
+   "Spearman(value, SHAP)": 0.44519935764737467,
+   "p": 2.1741773170550453e-23
+  },
+  "SystolicBP": {
+   "abnormal records": 43,
+   "abnormal -> SHAP pushes toward high (share)": 1.0,
+   "normal -> mean SHAP": -0.034958177375717235,
+   "abnormal -> mean SHAP": 0.34451023048562057,
+   "Spearman(value, SHAP)": 0.1572771568528263,
+   "p": 0.0007924892367817545
+  },
+  "DiastolicBP": {
+   "abnormal records": 112,
+   "abnormal -> SHAP pushes toward high (share)": 0.42857142857142855,
+   "normal -> mean SHAP": -0.01148574100768395,
+   "abnormal -> mean SHAP": 0.027749949208518955,
+   "Spearman(value, SHAP)": 0.43210099271482477,
+   "p": 5.501585209848068e-22
+  },
+  "BS": {
+   "abnormal records": 151,
+   "abnormal -> SHAP pushes toward high (share)": 0.6225165562913907,
+   "normal -> mean SHAP": -0.14235320796968312,
+   "abnormal -> mean SHAP": 0.18771435856868723,
+   "Spearman(value, SHAP)": 0.6334719121263163,
+   "p": 4.427952753386907e-52
+  },
+  "BodyTemp": {
+   "abnormal records": 80,
+   "abnormal -> SHAP pushes toward high (share)": 1.0,
+   "normal -> mean SHAP": -0.019651456287440004,
+   "abnormal -> mean SHAP": 0.12845262948173342,
+   "Spearman(value, SHAP)": 0.697446537388875,
+   "p": 4.122638667496713e-67
+  },
+  "HeartRate": {
+   "abnormal records": 0,
+   "abnormal -> SHAP pushes toward high (share)": null,
+   "normal -> mean SHAP": -0.0022273152444787156,
+   "abnormal -> mean SHAP": null,
+   "Spearman(value, SHAP)": 0.6970272309189026,
+   "p": 5.3287273883284e-67
+  }
+ },
+ "safety rule": {
+  "cards where the rule fires": 0.1504424778761062,
+  "cards": 452,
+  "lines changed": 69,
+  "lines in total": 1356,
+  "by feature": {
+   "Age": 12,
+   "SystolicBP": 0,
+   "DiastolicBP": 2,
+   "BS": 55,
+   "BodyTemp": 0,
+   "HeartRate": 0
+  }
+ },
+ "faithfulness (masking test)": {
+  "mask top-1": {
+   "mean |change in P(high)| top-SHAP": 0.21880609855009436,
+   "random features": 0.062018546250052646,
+   "records where top > random": 0.9933628318584071,
+   "wilcoxon p": 1.0447767393442589e-75
+  },
+  "mask top-2": {
+   "mean |change in P(high)| top-SHAP": 0.25776676340867866,
+   "random features": 0.11329557948217907,
+   "records where top > random": 0.8783185840707964,
+   "wilcoxon p": 4.79750722721645e-64
+  },
+  "mask top-3": {
+   "mean |change in P(high)| top-SHAP": 0.27349641726076046,
+   "random features": 0.15742625870992027,
+   "records where top > random": 0.8960176991150443,
+   "wilcoxon p": 2.057018746229709e-62
+  }
+ }
+}

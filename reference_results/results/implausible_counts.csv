@@ -1,0 +1,6 @@
+criterion,unique_records_of_452,rows_of_1014
+heart_rate_lt_40,1,2
+age_lt_13,24,39
+age_gt_60,7,8
+rule A: heart rate < 40 or age < 13,25,41
+rule B: rule A or age > 60,32,49

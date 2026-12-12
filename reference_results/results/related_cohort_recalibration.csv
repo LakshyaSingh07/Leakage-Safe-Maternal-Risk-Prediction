@@ -1,0 +1,7 @@
+model,version,intercept_shift,mean_p_high,observed,brier,auc,sensitivity,specificity
+Class-weighted reference,"original, argmax class",0.0,0.332704,0.442222,0.15065,0.878949,0.675879,0.926295
+Class-weighted reference,"original, P(high) >= 0.5",0.0,0.332704,0.442222,0.15065,0.878949,0.658291,0.928287
+Class-weighted reference,"intercept-recalibrated, P(high) >= 0.5",0.986159,0.442222,0.442222,0.134786,0.878949,0.726131,0.914343
+ISS,"original, argmax class",0.0,0.329712,0.442222,0.165887,0.808039,0.650754,0.930279
+ISS,"original, P(high) >= 0.5",0.0,0.329712,0.442222,0.165887,0.808039,0.630653,0.932271
+ISS,"intercept-recalibrated, P(high) >= 0.5",1.288442,0.442222,0.442222,0.149034,0.808039,0.758794,0.878486

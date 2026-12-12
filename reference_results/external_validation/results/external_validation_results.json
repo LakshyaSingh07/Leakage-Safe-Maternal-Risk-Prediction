@@ -1,0 +1,53 @@
+{
+ "external_rows": 1205,
+ "after_dropping_missing": 1181,
+ "after_plausible_age_10_60": 1178,
+ "after_removing_duplicates": 1063,
+ "rows_with_vitals_also_in_uci": 163,
+ "results": {
+  "Independent records only (vitals not in UCI)": {
+   "records": 900,
+   "true_high": 398,
+   "true_low": 502,
+   "AUC (P(high))": 0.8789490280085688,
+   "accuracy (high vs not high)": 0.8155555555555556,
+   "high-risk recall (sensitivity)": 0.6758793969849246,
+   "high-risk precision": 0.8790849673202614,
+   "specificity": 0.9262948207171314,
+   "F1 (high)": 0.7642045454545454,
+   "predicted low / mid / high": [
+    459,
+    135,
+    306
+   ],
+   "confusion [tn, fp, fn, tp]": [
+    465,
+    37,
+    129,
+    269
+   ]
+  },
+  "All cleaned records": {
+   "records": 1063,
+   "true_high": 440,
+   "true_low": 623,
+   "AUC (P(high))": 0.8816449000437764,
+   "accuracy (high vs not high)": 0.8344308560677328,
+   "high-risk recall (sensitivity)": 0.6954545454545454,
+   "high-risk precision": 0.8793103448275862,
+   "specificity": 0.9325842696629213,
+   "F1 (high)": 0.7766497461928934,
+   "predicted low / mid / high": [
+    545,
+    170,
+    348
+   ],
+   "confusion [tn, fp, fn, tp]": [
+    581,
+    42,
+    134,
+    306
+   ]
+  }
+ }
+}

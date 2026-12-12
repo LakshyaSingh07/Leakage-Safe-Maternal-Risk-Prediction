@@ -1,0 +1,6 @@
+# keep data and result files byte-identical on every system
+*.csv -text
+*.npy binary
+*.docx binary
+*.pdf binary
+*.png binary

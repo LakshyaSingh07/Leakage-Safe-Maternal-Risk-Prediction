@@ -1,0 +1,5 @@
+Split,Model,Paper (%),Min (%),Median (%),Max (%),Seeds matching paper,of
+Table 3 (stratified),Decision tree,85.7,83.7,84.7,85.7,14,50
+Table 3 (stratified),"Random forest 179 trees, log2",85.7,84.2,85.7,87.2,16,50
+Table 2 (random),Decision tree,80.3,79.3,80.8,82.3,10,50
+Table 2 (random),"Random forest 179 trees, log2",81.3,80.3,81.3,82.8,19,50

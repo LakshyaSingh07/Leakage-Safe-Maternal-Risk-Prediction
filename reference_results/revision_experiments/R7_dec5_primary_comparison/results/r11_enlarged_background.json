@@ -1,0 +1,72 @@
+{
+ "234 clinically normal (enlarged)": {
+  "background_records": 234,
+  "global ranking Kendall tau, mean over 45 fold pairs": 0.9525925925925924,
+  "min tau": 0.8666666666666666,
+  "per-record top-3 Jaccard, mean": 0.6701474926253687,
+  "records whose top feature is the same in all 10 models": 0.4336283185840708,
+  "direction agreement for contributions >= 0.02": 0.9755789473684211,
+  "most important feature per fold": [
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS"
+  ],
+  "cards of the final model": {
+   "top3_changed_vs_50_random_share": 0.8207964601769911,
+   "top3_changed_cards": 371,
+   "safety_rule_cards": 89,
+   "safety_rule_share": 0.19690265486725664,
+   "abnormal_pushes_high_share": 0.7426810477657936,
+   "abnormal_pushes_high_by_feature": {
+    "Age": 0.5855513307984791,
+    "SystolicBP": 1.0,
+    "DiastolicBP": 0.7053571428571429,
+    "BS": 0.8344370860927153,
+    "BodyTemp": 1.0,
+    "HeartRate": NaN
+   }
+  }
+ },
+ "40 drawn from the enlarged set": {
+  "background_records": 40,
+  "global ranking Kendall tau, mean over 45 fold pairs": 0.9377777777777777,
+  "min tau": 0.8666666666666666,
+  "per-record top-3 Jaccard, mean": 0.6484857423795477,
+  "records whose top feature is the same in all 10 models": 0.4557522123893805,
+  "direction agreement for contributions >= 0.02": 0.9738045738045737,
+  "most important feature per fold": [
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS",
+   "BS"
+  ],
+  "cards of the final model": {
+   "top3_changed_vs_50_random_share": 0.8407079646017699,
+   "top3_changed_cards": 380,
+   "safety_rule_cards": 108,
+   "safety_rule_share": 0.23893805309734514,
+   "abnormal_pushes_high_share": 0.7334360554699538,
+   "abnormal_pushes_high_by_feature": {
+    "Age": 0.5931558935361216,
+    "SystolicBP": 1.0,
+    "DiastolicBP": 0.6785714285714286,
+    "BS": 0.8013245033112583,
+    "BodyTemp": 1.0,
+    "HeartRate": NaN
+   }
+  }
+ }
+}

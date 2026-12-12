@@ -1,0 +1,5 @@
+protocol,model,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,mid_recall_mean,mid_recall_std
+"Grouped unique, n = 452",Published ensemble,0.72786538,0.04776493,0.64455875,0.08187036,0.27727273,0.18715648
+"Grouped unique, n = 452",Plain stacking,0.72990067,0.03989929,0.63802089,0.05442713,0.21818182,0.1104295
+"Garg-style grouped, n = 1,014",Published ensemble,0.65289177,0.0380155,0.62756969,0.04061981,0.28388805,0.09556038
+"Garg-style grouped, n = 1,014",Plain stacking,0.67594849,0.04538656,0.66595404,0.04835721,0.40576928,0.11337655

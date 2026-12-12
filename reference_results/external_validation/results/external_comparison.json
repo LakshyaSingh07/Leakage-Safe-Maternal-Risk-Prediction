@@ -1,0 +1,86 @@
+{
+ "Independent records (vitals not in UCI)": {
+  "A. Base paper ensemble (trained on 1,014 rows, as in paper)": {
+   "AUC": 0.8925478988568339,
+   "Accuracy": 0.8033333333333333,
+   "High-risk recall": 0.6482412060301508,
+   "High-risk precision": 0.8745762711864407,
+   "Specificity": 0.9262948207171314,
+   "F1 (high)": 0.7445887445887446,
+   "Missed high-risk (FN)": 140,
+   "False alarms (FP)": 37
+  },
+  "B. Base paper ensemble (trained on 452 unique rows)": {
+   "AUC": 0.8859736931670303,
+   "Accuracy": 0.8044444444444444,
+   "High-risk recall": 0.6633165829145728,
+   "High-risk precision": 0.8627450980392157,
+   "Specificity": 0.9163346613545816,
+   "F1 (high)": 0.75,
+   "Missed high-risk (FN)": 134,
+   "False alarms (FP)": 42
+  },
+  "C. Base paper XGBoost (trained on 1,014 rows)": {
+   "AUC": 0.8508653826903443,
+   "Accuracy": 0.7811111111111111,
+   "High-risk recall": 0.5979899497487438,
+   "High-risk precision": 0.8654545454545455,
+   "Specificity": 0.9262948207171314,
+   "F1 (high)": 0.7072808320950966,
+   "Missed high-risk (FN)": 160,
+   "False alarms (FP)": 37
+  },
+  "D. Our class-weighted stacking (trained on 452 unique rows)": {
+   "AUC": 0.8789490280085688,
+   "Accuracy": 0.8155555555555556,
+   "High-risk recall": 0.6758793969849246,
+   "High-risk precision": 0.8790849673202614,
+   "Specificity": 0.9262948207171314,
+   "F1 (high)": 0.7642045454545454,
+   "Missed high-risk (FN)": 129,
+   "False alarms (FP)": 37
+  }
+ },
+ "All cleaned records": {
+  "A. Base paper ensemble (trained on 1,014 rows, as in paper)": {
+   "AUC": 0.8996041879468846,
+   "Accuracy": 0.8269049858889934,
+   "High-risk recall": 0.6727272727272727,
+   "High-risk precision": 0.8809523809523809,
+   "Specificity": 0.9357945425361156,
+   "F1 (high)": 0.7628865979381443,
+   "Missed high-risk (FN)": 144,
+   "False alarms (FP)": 40
+  },
+  "B. Base paper ensemble (trained on 452 unique rows)": {
+   "AUC": 0.894050051072523,
+   "Accuracy": 0.8287864534336783,
+   "High-risk recall": 0.6886363636363636,
+   "High-risk precision": 0.8706896551724138,
+   "Specificity": 0.92776886035313,
+   "F1 (high)": 0.7690355329949239,
+   "Missed high-risk (FN)": 137,
+   "False alarms (FP)": 45
+  },
+  "C. Base paper XGBoost (trained on 1,014 rows)": {
+   "AUC": 0.8646815263388297,
+   "Accuracy": 0.8071495766698025,
+   "High-risk recall": 0.625,
+   "High-risk precision": 0.873015873015873,
+   "Specificity": 0.9357945425361156,
+   "F1 (high)": 0.7284768211920529,
+   "Missed high-risk (FN)": 165,
+   "False alarms (FP)": 40
+  },
+  "D. Our class-weighted stacking (trained on 452 unique rows)": {
+   "AUC": 0.8816449000437764,
+   "Accuracy": 0.8344308560677328,
+   "High-risk recall": 0.6954545454545454,
+   "High-risk precision": 0.8793103448275862,
+   "Specificity": 0.9325842696629213,
+   "F1 (high)": 0.7766497461928934,
+   "Missed high-risk (FN)": 134,
+   "False alarms (FP)": 42
+  }
+ }
+}

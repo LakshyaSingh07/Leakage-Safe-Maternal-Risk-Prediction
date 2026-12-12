@@ -1,0 +1,116 @@
+{
+ "family1_internal": {
+  "vsS mid recall (Wilcoxon)": {
+   "raw": 0.0078125,
+   "holm": 0.046875
+  },
+  "vsS mid detection (McNemar)": {
+   "raw": 0.0001220703125,
+   "holm": 0.0010986328125
+  },
+  "vsS high recall (Wilcoxon)": {
+   "raw": 1.0,
+   "holm": 1.0
+  },
+  "vsS macro F1 (Wilcoxon)": {
+   "raw": 0.037109375,
+   "holm": 0.1484375
+  },
+  "vsS accuracy (Wilcoxon)": {
+   "raw": 0.8984375,
+   "holm": 1.0
+  },
+  "vsA accuracy (Wilcoxon)": {
+   "raw": 0.001953125,
+   "holm": 0.015625
+  },
+  "vsA macro F1 (Wilcoxon)": {
+   "raw": 0.001953125,
+   "holm": 0.015625
+  },
+  "vsA high recall (Wilcoxon)": {
+   "raw": 0.0625,
+   "holm": 0.1875
+  },
+  "vsA high detection (McNemar)": {
+   "raw": 0.0224609375,
+   "holm": 0.1123046875
+  }
+ },
+ "family2_external_vs_published": {
+  "AUC": {
+   "raw": 0.001,
+   "holm": 0.006
+  },
+  "Accuracy": {
+   "raw": 0.099,
+   "holm": 0.1978
+  },
+  "High-risk recall": {
+   "raw": 0.031,
+   "holm": 0.155
+  },
+  "F1 (high)": {
+   "raw": 0.047,
+   "holm": 0.1732
+  },
+  "McNemar overall": {
+   "raw": 0.0989,
+   "holm": 0.1978
+  },
+  "McNemar high-risk": {
+   "raw": 0.0433,
+   "holm": 0.1732
+  }
+ },
+ "family3_grouped_unique": {
+  "W vs S accuracy (Wilcoxon)": {
+   "raw": 0.8828125,
+   "holm": 1.0
+  },
+  "W vs S macro_f1 (Wilcoxon)": {
+   "raw": 0.083984375,
+   "holm": 0.671875
+  },
+  "W vs S mid_recall (Wilcoxon)": {
+   "raw": 0.015625,
+   "holm": 0.15625
+  },
+  "W vs S high_recall (Wilcoxon)": {
+   "raw": 1.0,
+   "holm": 1.0
+  },
+  "W vs S mid (McNemar)": {
+   "raw": 7.62939453125e-06,
+   "holm": 9.1552734375e-05
+  },
+  "W vs S high (McNemar)": {
+   "raw": 1.0,
+   "holm": 1.0
+  },
+  "W vs A accuracy (Wilcoxon)": {
+   "raw": 0.5625,
+   "holm": 1.0
+  },
+  "W vs A macro_f1 (Wilcoxon)": {
+   "raw": 0.4921875,
+   "holm": 1.0
+  },
+  "W vs A mid_recall (Wilcoxon)": {
+   "raw": 0.0625,
+   "holm": 0.5625
+  },
+  "W vs A high_recall (Wilcoxon)": {
+   "raw": 0.3125,
+   "holm": 1.0
+  },
+  "W vs A mid (McNemar)": {
+   "raw": 0.007537841796875,
+   "holm": 0.082916259765625
+  },
+  "W vs A high (McNemar)": {
+   "raw": 0.21875,
+   "holm": 1.0
+  }
+ }
+}

@@ -1,0 +1,4 @@
+threshold,Class-weighted reference,ISS,Treat all,Treat none,Class-weighted reference true_positives,Class-weighted reference false_positives,ISS true_positives,ISS false_positives
+0.1,0.42477876,0.42477876,0.42477876,0.0,218,234,218,234
+0.2,0.35287611,0.3539823,0.35287611,0.0,218,234,209,196
+0.3,0.25821745,0.31700379,0.26042984,0.0,217,234,190,109

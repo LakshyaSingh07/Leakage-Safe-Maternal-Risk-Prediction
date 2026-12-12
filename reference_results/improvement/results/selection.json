@@ -1,0 +1,112 @@
+{
+ "current_high_recall": 0.8121212121212121,
+ "qualifying_variants": [
+  "Tuned stack (6 models), class-weighted + calibrated [raw]",
+  "Tuned stack (6 models), class-weighted + calibrated [engineered]",
+  "Tuned stack (6 models), class-weighted, conflicts removed [engineered]"
+ ],
+ "selected": "Tuned stack (6 models), class-weighted, conflicts removed [engineered]",
+ "internal_vs_current": {
+  "accuracy": {
+   "selected": 0.7104347826086956,
+   "current": 0.7257004830917875,
+   "wilcoxon_p": 0.46875
+  },
+  "macro_f1": {
+   "selected": 0.6618529467183218,
+   "current": 0.6585647382186014,
+   "wilcoxon_p": 0.6953125
+  },
+  "macro_auc": {
+   "selected": 0.8140487856462781,
+   "current": 0.802295628455503,
+   "wilcoxon_p": 0.375
+  },
+  "mid_recall": {
+   "selected": 0.3854545454545455,
+   "current": 0.3118181818181818,
+   "wilcoxon_p": 0.125
+  },
+  "high_recall": {
+   "selected": 0.8128787878787879,
+   "current": 0.8121212121212121,
+   "wilcoxon_p": 1.0
+  }
+ },
+ "final_params": {
+  "cat": {
+   "depth": 3,
+   "iterations": 534,
+   "l2_leaf_reg": 1.210202252006412,
+   "learning_rate": 0.04630689257805813
+  },
+  "xgb": {
+   "colsample_bytree": 0.6051123258362434,
+   "learning_rate": 0.07485545990052293,
+   "max_depth": 2,
+   "min_child_weight": 6,
+   "n_estimators": 336,
+   "reg_lambda": 13.314838347109344,
+   "subsample": 0.8855047735832215
+  },
+  "rf": {
+   "max_depth": 10,
+   "max_features": null,
+   "min_samples_leaf": 9
+  }
+ },
+ "external_n": 900,
+ "external": {
+  "selected": {
+   "AUC": 0.804765861178402,
+   "Accuracy": 0.7977777777777778,
+   "High-risk recall": 0.6331658291457286,
+   "F1 (high)": 0.7346938775510204
+  },
+  "current": {
+   "AUC": 0.8789490280085688,
+   "Accuracy": 0.8155555555555556,
+   "High-risk recall": 0.6758793969849246,
+   "F1 (high)": 0.7642045454545454
+  }
+ },
+ "external_significance_vs_current": {
+  "AUC": {
+   "diff (selected - current)": -0.07418316683016679,
+   "95% CI": [
+    -0.09255952433945906,
+    -0.057069055566355116
+   ],
+   "p": 0.0
+  },
+  "High-risk recall": {
+   "diff (selected - current)": -0.042713567839196,
+   "95% CI": [
+    -0.06516426936907485,
+    -0.019557522650342943
+   ],
+   "p": 0.002
+  },
+  "F1 (high)": {
+   "diff (selected - current)": -0.029510667903524967,
+   "95% CI": [
+    -0.046499986113880926,
+    -0.012861393492875357
+   ],
+   "p": 0.001
+  },
+  "Accuracy": {
+   "diff (selected - current)": -0.01777777777777778,
+   "95% CI": [
+    -0.028888888888888853,
+    -0.00666666666666671
+   ],
+   "p": 0.001
+  },
+  "McNemar high-risk detection": {
+   "only selected detects": 3,
+   "only current detects": 20,
+   "p": 0.00048828125
+  }
+ }
+}

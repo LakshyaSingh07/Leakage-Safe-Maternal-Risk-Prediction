@@ -1,0 +1,5 @@
+background,cards_top3_set_differs_from_50,share_top3_set_differs,cards_top3_order_differs_from_50,cards_first_reason_differs_from_50,safety_rule_cards,safety_rule_card_share,safety_rule_sentences,oof_errors_among_rule_cards,oof_error_rate_rule_cards,oof_error_rate_other_cards,oof_error_rate_overall,oof_fisher_p,in_sample_errors_among_rule_cards,in_sample_error_rate_rule_cards,in_sample_error_rate_other_cards,in_sample_error_rate_overall,in_sample_fisher_p,pooled_abnormal_pushes_high
+50 random,0,0.0,0,0,68,0.15044248,69,24,0.35294118,0.26041667,0.27433628,0.13969446,19,0.27941176,0.25260417,0.25663717,0.65264079,0.57318952
+100 random,36,0.07964602,51,4,68,0.15044248,69,23,0.33823529,0.26302083,0.27433628,0.23768695,19,0.27941176,0.25260417,0.25663717,0.65264079,0.56086287
+All 452,60,0.13274336,91,14,62,0.13716814,62,22,0.35483871,0.26153846,0.27433628,0.12839943,18,0.29032258,0.25128205,0.25663717,0.53247463,0.58089368
+40 clinically normal,383,0.84734513,404,301,97,0.21460177,100,26,0.26804124,0.27605634,0.27433628,1.0,25,0.25773196,0.25633803,0.25663717,1.0,0.72727273

@@ -1,0 +1,10 @@
+{
+  "experiment": "E3 repeated CV robustness analysis",
+  "dataset_rows_after_exact_deduplication": 452,
+  "dataset_sha256": "a1f7025719f84715096e0d1f95ae2e56b57809b9b15449e1836c96a7d976ae9b",
+  "row_level_protocol": "10 repetitions x StratifiedKFold(10), seeds=(7, 19, 31, 43, 59, 71, 83, 97, 109, 127)",
+  "grouped_protocol": "5 repetitions x StratifiedGroupKFold(5), seeds=(7, 29, 53, 79, 107)",
+  "inner_tuning": "RandomizedSearchCV, five folds, macro-F1, 15 draws per base learner per outer fold",
+  "comparison": "ISS minus class-weighted reference stack",
+  "inference": "Nadeau-Bengio corrected resampled t-test; exact McNemar test on pooled held-out decisions."
+}
