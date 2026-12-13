@@ -1,7 +1,7 @@
 % Supplementary Information. Built by build_springer.py.
 @title Supplementary Information for: Duplicate Leakage, Class-Weighted Stacking and Safe Explanations for Maternal Risk Prediction from Vital Signs: A Reproduction Study
 @authors Lakshya Singh, Bhuwan Bhaskar, Dinesh Tiwari*
-@corr *Corresponding author: dinesh.tiwari@galgotiasuniversity.edu.in
+@corr *Corresponding author: dineshtiwarimnnit@gmail.com
 
 # Notes on methods
 

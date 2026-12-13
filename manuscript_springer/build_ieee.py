@@ -260,7 +260,7 @@ def title_block(doc, meta, cites, missing, size=22):
 
 def author_footnote(doc, meta):
     """Affiliations and e-mails as an IEEE-style first-page footnote: a frame anchored at the foot of the first column."""
-    emails = meta["emails"][0].split(": ", 1)[1].replace(";", ",") + ", dinesh.tiwari@galgotiasuniversity.edu.in"
+    emails = meta["emails"][0].split(": ", 1)[1].replace(";", ",") + ", dineshtiwarimnnit@gmail.com"
     txt = ("L. Singh, B. Bhaskar, and D. Tiwari are with the " + re.sub(r"\^[^^]*\^", "", meta["affil"][0]) +
            f" (e-mail: {emails}). Corresponding author: Dinesh Tiwari.")
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY

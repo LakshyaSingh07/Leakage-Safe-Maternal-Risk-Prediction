@@ -86,4 +86,4 @@ Notebooks 03-15 end by comparing your numbers with `reference_results/`. All see
 Code: MIT (see `LICENSE`). The datasets and the base paper's code keep their original licences. The manuscript in `paper/` is not covered by the MIT licence; its copyright remains with the authors.
 
 ## Contact
-Corresponding author: Dinesh Tiwari, Galgotias University (dinesh.tiwari@galgotiasuniversity.edu.in)
+Corresponding author: Dinesh Tiwari, Galgotias University (dineshtiwarimnnit@gmail.com)
