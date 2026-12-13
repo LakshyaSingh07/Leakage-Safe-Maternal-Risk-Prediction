@@ -266,7 +266,7 @@ def author_footnote(doc, meta):
     p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
     pPr = p._p.get_or_add_pPr()
     fr = OxmlElement("w:framePr")
-    for k, v in (("w:w", "5060"), ("w:wrap", "around"), ("w:vAnchor", "page"), ("w:hAnchor", "margin"), ("w:x", "0"), ("w:y", "13250"), ("w:hSpace", "0"), ("w:vSpace", "120")):
+    for k, v in (("w:w", "5060"), ("w:wrap", "around"), ("w:vAnchor", "margin"), ("w:hAnchor", "margin"), ("w:x", "0"), ("w:yAlign", "bottom"), ("w:hSpace", "0"), ("w:vSpace", "120")):
         fr.set(qn(k), v)
     pPr.insert(0, fr)
     bd = OxmlElement("w:pBdr"); top = OxmlElement("w:top")
