@@ -4,7 +4,7 @@
    implementation and compares them with results/primary_comparison_corrected_tests.csv.
 2. Recomputes the grouped comparator means (C2) from the grouped fold files.
 3. Every decimal number in the new documents must occur either in the verified December manuscript
-   (manuscript/manuscript_final.docx, 313 checks by verify_manuscript.py) or among the values of the new result files.
+   (313 checks by verify_manuscript.py; its numbers are stored in verified_inputs.json) or among the values of the new result files.
    Numbers that occur in neither are listed with their context.
 Usage: python verify_springer.py <final_dir> [folder containing python-docx, if it is not installed]
 """
@@ -73,8 +73,7 @@ def doc_text(path):
 
 
 NUM = re.compile(r"(?<![\w.])-?\d+(?:,\d{3})*\.\d+")
-old = doc_text(D / "manuscript/manuscript_final.docx")
-allowed = {s.lstrip("-") for s in NUM.findall(old)}
+allowed = set(json.load(open(HERE / "verified_inputs.json", encoding="utf-8"))["verified_numbers"])
 
 
 def add(x):

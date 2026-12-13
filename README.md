@@ -28,11 +28,9 @@ Python 3.12:
 ```
 pip install -r requirements.txt
 python tools/use_reference_results.py .
-python -X utf8 revision_experiments/R6_dec4_reporting/verify_manuscript.py . manuscript/manuscript_final.docx
 python -X utf8 manuscript_springer/verify_springer.py .
 ```
-The first check compares the numbers of the 4 December version (Tables II-X and text) with the saved folds, predictions and SHAP values; expected last line: `checks passed: 313; failed: 0`.
-The second recomputes the corrected tests of the current version and checks that every number in it occurs in the verified version or in the new result files; expected last line: `FAILURES: 0`.
+The check recomputes the corrected tests and checks that every number in the paper and its Supplementary Information occurs in the result files (or among the values verified for an earlier draft, stored in `manuscript_springer/verified_inputs.json`); expected last line: `FAILURES: 0`.
 
 ## Notebooks
 Run them from the `notebooks/` folder, or open them in Google Colab (*File > Open notebook > GitHub*); the first cell then downloads this repository and installs the library versions.
@@ -45,22 +43,20 @@ If Colab asks to restart the session after the installation, restart and run all
 | 03_reproduce_tables_2_3 | Table II | - | 5-10 min |
 | 04_duplicate_leakage | Table III, base models in Table IV | - | 15-30 min |
 | 05_proposed_model | Table IV (stacking rows); saves the reference model | - | 15-20 min |
-| 06_medium_risk_and_explanations | Table IV, Sec. IV-E, Fig. 5 | 05 | 1 h |
+| 06_medium_risk_and_explanations | Table IV, Sec. IV-E, Fig. 2 | 05 | 1 h |
 | 07_profile_grouped_validation | Table VI (reference rows), Sec. IV-D | - | 35-45 min |
 | 08_related_cohort | Table VIII (reference), Sec. IV-F | 05-07 | 10 min |
-| 09_improvement_ablation | selection of the ISS, Sec. IV-F | 05, 06 | 1.5 h |
-| 10_clinically_constrained_model | CCOS, Sec. IV-G | 05, 06 | 40 min |
-| 11_ablation_and_grouped_iss | Tables IV (ISS), VI, IX | - | 4.5 h |
-| 12_repeated_cross_validation | Table V | - | 9.5 h |
-| 13_calibration_and_decision_curves | Tables VIII, X | - | 1 h |
-| 14_shap_background_and_near_duplicates | Tables VII, VIII | 05 | 20 min |
+| 09_improvement_ablation | selection of the ISS, Table S1 | 05, 06 | 1.5 h |
+| 10_clinically_constrained_model | CCOS, Supplementary Information | 05, 06 | 40 min |
+| 11_ablation_and_grouped_iss | Tables IV (ISS), VI, S1 | - | 4.5 h |
+| 12_repeated_cross_validation | Table S8 (folds reused for Table V) | - | 9.5 h |
+| 13_calibration_and_decision_curves | Tables VIII, S6 | - | 1 h |
+| 14_shap_background_and_near_duplicates | Tables VII, VIII, S4 | 05 | 20 min |
 | 15_implausible_records | Secs. III-A, IV-C | - | 1 h |
-| 16_tables_and_figures | Figs. 1-4, 6, 7; number check | 05 | 2 min |
+| 16_tables_and_figures | Figs. 1, S1-S4; number check | 05 | 2 min |
 | 17_primary_comparison_baselines_backgrounds | Tables V-VIII, S5-S8, Fig. 3 | 12, 13 | 4.5 h |
 
-Table, figure and section numbers in notebooks 01-16 refer to the 4 December version (`manuscript/`). In the current version (`paper/`):
-Tables I-IV, VI and VIII keep their numbers; the old Table V is Table S1 (the new Table V holds the primary comparison); Table VII is condensed (full version: Table S3); Table IX is Table S2; Table X is Table S4;
-Fig. 5 is Fig. 2; Fig. 7 is Fig. 3 (with bootstrap bands); Figs. 2, 3, 4 and 6 are Figs. S1-S4; the method subsections are renumbered (III-A to III-G); CCOS (IV-G) is in the Supplementary Information.
+Table, figure and section numbers refer to the paper in `paper/` (Tables S1-S8 and Figs. S1-S4: its Supplementary Information).
 
 Notebooks 03-15 end by comparing your numbers with `reference_results/`. All seeds are fixed; very small differences can still come from other CPUs or library builds.
 
@@ -69,7 +65,7 @@ Notebooks 03-15 end by comparing your numbers with `reference_results/`. All see
 |---|---|
 | `notebooks/` | the 17 notebooks above |
 | `paper/`, `figures/` | current manuscript (IEEE format), Supplementary Information and TRIPOD+AI checklist (PDF, Word); figures |
-| `manuscript/`, `manuscript_springer/` | 4 December version (checked by `verify_manuscript.py`); sources and build scripts of the current version |
+| `manuscript_springer/` | sources and build scripts of the paper, and the number check `verify_springer.py` |
 | `dataset/`, `external_data/` | the two public datasets, unchanged (sources in `SOURCE.md`) |
 | `analysis/`, `reproduction/`, `external_validation/`, `improvement/`, `clinical_constraints/` | scripts called by notebooks 03-10 |
 | `revision_experiments/` | scripts called by notebooks 11-16 |

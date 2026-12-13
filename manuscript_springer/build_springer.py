@@ -17,12 +17,13 @@ import pandas as pd  # noqa: E402
 from docx.enum.section import WD_SECTION  # noqa: E402
 from docx.enum.table import WD_TABLE_ALIGNMENT  # noqa: E402
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING, WD_TAB_ALIGNMENT  # noqa: E402
-from docx.oxml import OxmlElement  # noqa: E402
+from docx.oxml import OxmlElement, parse_xml  # noqa: E402
 from docx.oxml.ns import qn  # noqa: E402
 from docx.shared import Cm, Pt  # noqa: E402
 
 HERE = D / "manuscript_springer"; RES = D / "results"; R7 = D / "revision_experiments/R7_dec5_primary_comparison/results"
-OLD = D / "manuscript/manuscript_final.docx"
+# tables, equations, explanation cards and reference texts of the verified 4 Dec 2026 manuscript (see the _note in the file)
+VERIFIED = json.load(open(HERE / "verified_inputs.json", encoding="utf-8"))
 MINUS = "−"
 
 
@@ -146,7 +147,7 @@ def T(header, rows, note="", widths=None, bold_rows=()):
 
 
 def old_tables():
-    return [[[c.text for c in r.cells] for r in t.rows] for t in docx.Document(str(OLD)).tables]
+    return VERIFIED["tables"]
 
 
 OT = old_tables()
@@ -419,16 +420,11 @@ def add_figure(doc, num, caption, img=None, cards=None, cites=None, missing=None
 
 
 def old_equations():
-    d = docx.Document(str(OLD)); eqs = []
-    for p in d.paragraphs:
-        if p._p.findall(".//" + qn("m:oMath")):
-            eqs.append(p._p)
-    return eqs
+    return [parse_xml(x) for x in VERIFIED["equations"]]
 
 
 def old_cards():
-    d = docx.Document(str(OLD)); t = d.tables[7]
-    return [p._p for p in t.cell(0, 0).paragraphs]
+    return [parse_xml(x) for x in VERIFIED["cards"]]
 
 
 # ----------------------------------------------------------------------------------------------------------- build
@@ -516,7 +512,7 @@ def build(src, out, tables, figures, bib, supplement=False, lines=True):
 if __name__ == "__main__":
     from bib import BIB
     from supplement_tables import supp_tables
-    figs = {"workflow": {"img": D / "figures/fig1_workflow.png", "caption": "Overview of the study. Left: main pipeline; right: the analysis attached to each stage.", "width": 15.5},
+    figs = {"workflow": {"img": D / "figures/fig1_workflow_v2.png", "caption": "Overview of the study. Left: main pipeline; right: the analysis attached to each stage.", "width": 15.5},
             "cards": {"cards": old_cards(), "caption": "Explanation cards of the class-weighted reference. (a) Illustrative reading; (b) a record of the dataset (true label: medium risk) for which the safety rule replaced a misleading sentence. ▲ marks a sentence set by the safety rule; all other sentences follow the model explanation."},
             "dca": {"img": D / "figures/fig3_springer_calibration_decision_curve.png", "caption": "Calibration and decision curves for the class-weighted reference and the ISS. (a) Out-of-fold calibration of P(high), n = 452. (b) Calibration of P(high) on the related cohort, n = 900. (c) Net benefit of referring medium- or high-risk women, out-of-fold, n = 452, with 95% bootstrap bands (2,000 resamples). Repeated-CV curves and referrals per 100 women: Supplementary Table {supp:dca}.", "width": 13.0}}
     figs["workflow"]["img"] = D / "figures/fig1_workflow_v2.png"

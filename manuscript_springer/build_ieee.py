@@ -25,13 +25,7 @@ KEYS = ["who2025", "malde2025", "acog2020", "uci", "ahmed2020", "mondal2023", "p
 
 def ieee_bib():
     """Reference texts of the verified 4 Dec IEEE manuscript, keyed by the keys of bib.py (order of that manuscript)."""
-    d = docx.Document(str(B.OLD)); refs = {}; on = False
-    for p in d.paragraphs:
-        if p.text.strip() == "References":
-            on = True; continue
-        m = re.match(r"\[(\d+)\]\s*(.*)", p.text.strip())
-        if on and m:
-            refs[int(m.group(1))] = m.group(2).strip()
+    refs = {int(k): v for k, v in B.VERIFIED["references"].items()}
     assert len(refs) == len(KEYS) == 45, len(refs)
     bib = {k: refs[i + 1] for i, k in enumerate(KEYS)}
     assert "Malde" in bib["malde2025"] and "Garg" in bib["garg2026"] and "Sundararajan" in bib["sundararajan2020"] and "Nadeau" in bib["nadeau2003"]
@@ -299,7 +293,7 @@ if __name__ == "__main__":
     B.V["fmt_c5"] = ("The manuscript keeps the IEEE two-column template, with Index Terms and IEEE-style references, because the authors are targeting an IEEE journal. "
                      "A Declarations section now gives CRediT roles for each named author, an AI-use statement, and data and code availability. "
                      "A Springer-format version (single column, double spacing, line numbers, Keywords) is also available if a Springer journal is chosen.")
-    figs = {"workflow": {"img": B.D / "figures/fig1_workflow.png", "caption": "Overview of the study. Left: main pipeline; right: the analysis attached to each stage."},
+    figs = {"workflow": {"img": B.D / "figures/fig1_workflow_v2.png", "caption": "Overview of the study. Left: main pipeline; right: the analysis attached to each stage."},
             "cards": {"cards": B.old_cards(), "caption": "Explanation cards of the class-weighted reference. (a) Illustrative reading; (b) a record of the dataset (true label: medium risk) for which the safety rule replaced a misleading sentence. ▲ marks a sentence set by the safety rule; all other sentences follow the model explanation."},
             "dca": {"img": B.D / "figures/fig3_springer_calibration_decision_curve.png", "caption": "Calibration and decision curves for the class-weighted reference and the ISS. (a) Out-of-fold calibration of P(high), n = 452. (b) Calibration of P(high) on the related cohort, n = 900. (c) Net benefit of referring medium- or high-risk women, out-of-fold, n = 452, with 95% bootstrap bands (2,000 resamples). Repeated-CV curves and referrals per 100 women: Supplementary Table {supp:dca}."}}
     figs["workflow"] = {"img": B.D / "figures/fig1_workflow_v2.png", "caption": "Overview of the study. Left: main pipeline; right: the analyses attached to each step; dashed boxes: secondary analyses."}

@@ -1,4 +1,4 @@
-"""Figs. 2-4 of the paper (single-column width, 3.5 in). Usage: python -I make_paper_figures.py <repository folder>"""
+"""Supplementary Figs. S1-S3 (single-column width, 3.5 in). Usage: python -I make_paper_figures.py <repository folder>"""
 import json
 import os
 import sys

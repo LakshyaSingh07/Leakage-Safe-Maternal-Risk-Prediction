@@ -1,0 +1,924 @@
+{
+"_note": "Inputs taken unchanged from the verified 4 December 2026 manuscript (313 checks against the result files by revision_experiments/R6_dec4_reporting/verify_manuscript.py): its tables, equations, explanation cards, reference texts, and the set of decimal numbers it contained (used by verify_springer.py as already-verified values).",
+"tables": [
+[
+[
+"Study",
+"Duplicates handled",
+"Grouped CV",
+"Stacking",
+"Second dataset",
+"Evaluation of explanations"
+],
+[
+"Malde et al. [2]",
+"No",
+"No",
+"Probability average",
+"No",
+"Global feature relevance only"
+],
+[
+"Garg et al. [11]",
+"Yes",
+"Yes",
+"No",
+"No",
+"Global SHAP and permutation importance"
+],
+[
+"Yesmin et al. [25]",
+"Not mentioned",
+"Not mentioned",
+"No (XGBoost)",
+"No",
+"Rated by 14 healthcare professionals"
+],
+[
+"This work",
+"Yes",
+"Yes",
+"Yes",
+"Related cohort",
+"Stability, faithfulness, background sensitivity; no human rating"
+]
+],
+[
+[
+"Model",
+"Paper Tab. 3",
+"Ours",
+"Paper Tab. 2",
+"Ours"
+],
+[
+"Gaussian naive Bayes",
+"65.5",
+"65.5",
+"57.6",
+"57.6"
+],
+[
+"SVM",
+"61.5",
+"61.6",
+"59.6",
+"59.6"
+],
+[
+"Gradient boosting",
+"81.3",
+"81.3",
+"73.9",
+"73.9"
+],
+[
+"Decision treea",
+"85.7",
+"84.7",
+"80.3",
+"82.3"
+],
+[
+"Random forest",
+"85.7",
+"85.7",
+"81.3",
+"81.3"
+],
+[
+"XGBoost",
+"86.7",
+"86.7",
+"84.2",
+"84.2"
+],
+[
+"CatBoost",
+"84.7",
+"84.7",
+"84.7b",
+"82.8"
+],
+[
+"Weighted ensemble",
+"87.2",
+"87.2",
+"–",
+"–"
+]
+],
+[
+[
+"Model",
+"Acc. orig.",
+"Acc. dedup.",
+"Mid recall orig.",
+"Mid recall dedup."
+],
+[
+"CatBoost",
+"86.3",
+"63.7",
+"0.85",
+"0.26"
+],
+[
+"XGBoost",
+"87.4",
+"64.6",
+"0.86",
+"0.26"
+],
+[
+"Random forest",
+"70.0",
+"72.1",
+"0.27",
+"0.09"
+],
+[
+"Weighted ensemble",
+"87.8",
+"65.3",
+"0.85",
+"0.21"
+]
+],
+[
+[
+"Method",
+"Accuracy",
+"Macro-F1",
+"Macro-AUC",
+"Medium R.",
+"High R."
+],
+[
+"Published ensemble",
+"0.653 ± 0.043",
+"0.576 ± 0.064",
+"0.777 ± 0.052",
+"0.215 ± 0.159",
+"0.733 ± 0.157"
+],
+[
+"CatBoost",
+"0.637 ± 0.047",
+"0.579 ± 0.053",
+"0.760 ± 0.047",
+"0.262 ± 0.124",
+"0.705 ± 0.133"
+],
+[
+"XGBoost",
+"0.646 ± 0.049",
+"0.580 ± 0.076",
+"0.772 ± 0.060",
+"0.262 ± 0.163",
+"0.706 ± 0.169"
+],
+[
+"Random forest",
+"0.721 ± 0.036",
+"0.588 ± 0.055",
+"0.806 ± 0.064",
+"0.095 ± 0.088",
+"0.803 ± 0.119"
+],
+[
+"Plain stacking",
+"0.728 ± 0.037",
+"0.627 ± 0.050",
+"0.799 ± 0.051",
+"0.180 ± 0.083",
+"0.812 ± 0.124"
+],
+[
+"Class-weighted reference",
+"0.726 ± 0.047",
+"0.659 ± 0.066",
+"0.802 ± 0.052",
+"0.312 ± 0.140",
+"0.812 ± 0.124"
+],
+[
+"ISS (initial selection)",
+"0.710 ± 0.066",
+"0.662 ± 0.081",
+"0.814 ± 0.061",
+"0.385 ± 0.177",
+"0.813 ± 0.160"
+]
+],
+[
+[
+"Repeated-CV comparison (ISS − reference)",
+"Mean difference [95% CI]",
+"Corrected p",
+"Pooled McNemar",
+"Interpretation"
+],
+[
+"10 × 10 row-level: accuracy",
+"-0.013 [-0.043, 0.016]",
+"0.383",
+"198 vs 257; 0.006",
+"No corrected-test evidence"
+],
+[
+"10 × 10 row-level: macro-F1",
+"+0.004 [-0.029, 0.037]",
+"0.825",
+"—",
+"No corrected-test evidence"
+],
+[
+"10 × 10 row-level: medium R.",
+"+0.061 [-0.014, 0.136]",
+"0.112",
+"114 vs 49; <0.001",
+"Initial gain not robust"
+],
+[
+"10 × 10 row-level: high R.",
+"+0.009 [-0.040, 0.057]",
+"0.715",
+"35 vs 25; 0.245",
+"No corrected-test evidence"
+],
+[
+"5 × 5 grouped: accuracy",
+"-0.013 [-0.056, 0.029]",
+"0.527",
+"92 vs 122; 0.047",
+"No corrected-test evidence"
+],
+[
+"5 × 5 grouped: macro-F1",
+"-0.005 [-0.051, 0.040]",
+"0.820",
+"—",
+"No corrected-test evidence"
+],
+[
+"5 × 5 grouped: macro-AUC",
+"-0.002 [-0.021, 0.018]",
+"0.874",
+"—",
+"No corrected-test evidence"
+],
+[
+"5 × 5 grouped: medium R.",
+"+0.023 [-0.067, 0.113]",
+"0.607",
+"45 vs 33; 0.213",
+"No corrected-test evidence"
+],
+[
+"5 × 5 grouped: high R.",
+"-0.012 [-0.070, 0.046]",
+"0.667",
+"13 vs 20; 0.296",
+"No corrected-test evidence"
+]
+],
+[
+[
+"Protocol",
+"Model",
+"Accuracy",
+"Macro-F1",
+"Medium R."
+],
+[
+"Initial 10-fold, n = 452",
+"Reference",
+"0.726 ± 0.047",
+"0.659 ± 0.066",
+"0.312 ± 0.140"
+],
+[
+"Initial 10-fold, n = 452",
+"ISS",
+"0.710 ± 0.066",
+"0.662 ± 0.081",
+"0.385 ± 0.177"
+],
+[
+"Grouped unique, n = 452",
+"Reference",
+"0.724 ± 0.044",
+"0.671 ± 0.069",
+"0.391 ± 0.186"
+],
+[
+"Grouped unique, n = 452",
+"ISS",
+"0.699 ± 0.048",
+"0.649 ± 0.073",
+"0.373 ± 0.206"
+],
+[
+"Garg-style grouped, n = 1,014",
+"Reference",
+"0.670 ± 0.039",
+"0.664 ± 0.042",
+"0.430 ± 0.120"
+],
+[
+"Garg-style grouped, n = 1,014",
+"ISS",
+"0.667 ± 0.042",
+"0.654 ± 0.039",
+"0.380 ± 0.107"
+]
+],
+[
+[
+"Explanation check",
+"Result"
+],
+[
+"SHAP background: 50 random profiles (main analysis)",
+"Safety rule on 68/452 cards (15.0%); 24/68 (35.3%) misclassified"
+],
+[
+"SHAP background: 100 random profiles",
+"Top-3 reasons differ on 36/452 cards (8.0%). Safety rule on 68/452 cards (15.0%); 23/68 (33.8%) misclassified"
+],
+[
+"SHAP background: all 452 records",
+"Top-3 reasons differ on 60/452 cards (13.3%). Safety rule on 62/452 cards (13.7%); 22/62 (35.5%) misclassified"
+],
+[
+"SHAP background: 40 clinically normal profiles",
+"Top-3 reasons differ on 383/452 cards (84.7%). Safety rule on 97/452 cards (21.5%); 26/97 (26.8%) misclassified"
+],
+[
+"Faithfulness: top 1 feature, 50 draws",
+"Mean probability change 0.219 vs 0.062 random; p < 0.001"
+],
+[
+"Faithfulness: top 2 features, 50 draws",
+"0.258 vs 0.113 random; p < 0.001"
+],
+[
+"Faithfulness: top 3 features, 50 draws",
+"0.273 vs 0.157 random; p < 0.001"
+]
+],
+[
+[
+"(a) Age 40, BP 150/100 mmHg, blood sugar 15 mmol/L (270 mg/dL), 98 °F (36.7 °C), 86 bpm\nPredicted category: HIGH. Why:\n• Your blood sugar of 15 mmol/L (270 mg/dL) is high (7.8 mmol/L [140 mg/dL] or more); this pushed your result toward higher risk.\n• Your systolic BP of 150 mmHg is in the hypertension range (140 mmHg or more); this pushed your result toward higher risk.\n• Your diastolic BP of 100 mmHg is in the hypertension range (90 mmHg or more); this pushed your result toward higher risk.\n(b) Age 50, BP 140/80 mmHg, blood sugar 6.7 mmol/L (121 mg/dL), 98 °F (36.7 °C), 70 bpm\nPredicted category: HIGH. Why:\n• Your systolic BP of 140 mmHg is in the hypertension range (140 mmHg or more); this pushed your result toward higher risk.\n• Your blood sugar of 6.7 mmol/L (121 mg/dL) is normal; this pushed your result toward lower risk.\n▲ Your age of 50 years is in a higher-risk age group (under 20 or 35+). Please mention it to your doctor. (safety rule; SHAP −0.020)\nEach card ends: “This is not a diagnosis. Please share these readings with your doctor.”"
+]
+],
+[
+[
+"Model / cohort subset",
+"High-risk AUC",
+"Accuracy",
+"Sensitivity",
+"Specificity",
+"F1"
+],
+[
+"Reference; all related records (n = 900)",
+"0.879",
+"0.816",
+"0.676",
+"0.926",
+"0.764"
+],
+[
+"Reference; after near-duplicate removal (n = 830)",
+"0.881",
+"0.810",
+"0.678",
+"0.922",
+"0.766"
+],
+[
+"ISS; all related records (n = 900)",
+"0.808",
+"0.807",
+"0.651",
+"0.930",
+"0.749"
+],
+[
+"ISS; after near-duplicate removal (n = 830)",
+"0.811",
+"0.799",
+"0.649",
+"0.926",
+"0.748"
+]
+],
+[
+[
+"Ablation variant",
+"Macro-F1",
+"Medium R.",
+"High R."
+],
+[
+"Reference authors settings",
+"0.659 ± 0.066",
+"0.312 ± 0.140",
+"0.812 ± 0.124"
+],
+[
+"Nested-CV tuning only",
+"0.665 ± 0.070",
+"0.358 ± 0.166",
+"0.804 ± 0.138"
+],
+[
+"Engineered features",
+"0.652 ± 0.072",
+"0.321 ± 0.156",
+"0.821 ± 0.120"
+],
+[
+"Six-model stack",
+"0.638 ± 0.068",
+"0.285 ± 0.135",
+"0.812 ± 0.157"
+],
+[
+"Sigmoid calibration only",
+"0.573 ± 0.046",
+"0.068 ± 0.082",
+"0.830 ± 0.131"
+],
+[
+"Conflict-profile removal",
+"0.666 ± 0.071",
+"0.375 ± 0.160",
+"0.804 ± 0.131"
+],
+[
+"Tuning + engineered features",
+"0.659 ± 0.063",
+"0.348 ± 0.143",
+"0.795 ± 0.133"
+],
+[
+"Tuning + engineered + six models",
+"0.658 ± 0.072",
+"0.348 ± 0.156",
+"0.804 ± 0.138"
+],
+[
+"ISS (all selected components)",
+"0.662 ± 0.081",
+"0.385 ± 0.177",
+"0.813 ± 0.160"
+]
+],
+[
+[
+"Calibration / referral measure",
+"Reference",
+"ISS",
+"Evaluation set"
+],
+[
+"High-risk Brier score",
+"0.083",
+"0.080",
+"Internal OOF"
+],
+[
+"High-risk calibration intercept",
+"-0.198",
+"-0.126",
+"Internal OOF"
+],
+[
+"High-risk calibration slope",
+"1.172",
+"0.969",
+"Internal OOF"
+],
+[
+"Multiclass Brier score",
+"0.435",
+"0.416",
+"Internal OOF"
+],
+[
+"High-risk Brier score",
+"0.151",
+"0.166",
+"Related cohort, n = 900"
+],
+[
+"High-risk calibration intercept",
+"0.853",
+"0.623",
+"Related cohort, n = 900"
+],
+[
+"High-risk calibration slope",
+"0.913",
+"0.629",
+"Related cohort, n = 900"
+],
+[
+"Sensitivity at 80% specificity",
+"0.752",
+"0.761",
+"Internal OOF; medium-or-high referral"
+],
+[
+"Referral threshold at 80% specificity",
+"0.472",
+"0.531",
+"Internal OOF; medium-or-high referral"
+],
+[
+"OOF confusion matrix (rows true; columns predicted L/M/H)",
+"204,24,6 / 52,33,21 / 8,13,91",
+"189,38,7 / 46,41,19 / 6,15,91",
+"Internal 3x3; reference / ISS"
+]
+]
+],
+"equations": [
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"7F1D67D9\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:tabs><w:tab w:val=\"center\" w:pos=\"2520\"/><w:tab w:val=\"right\" w:pos=\"5040\"/></w:tabs><w:spacing w:before=\"60\" w:after=\"60\"/></w:pPr><w:r><w:tab/></w:r><m:oMath><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>p̂</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>A</m:t></m:r></m:sub></m:sSub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>(x)=</m:t></m:r><m:nary><m:naryPr><m:chr m:val=\"∑\"/><m:limLoc m:val=\"undOvr\"/><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:naryPr><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>m=1</m:t></m:r></m:sub><m:sup><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>3</m:t></m:r></m:sup><m:e><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>w</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>m</m:t></m:r></m:sub></m:sSub><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>p</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>m</m:t></m:r></m:sub></m:sSub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>(x)</m:t></m:r></m:e></m:nary><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t xml:space=\"preserve\">,  </m:t></m:r><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>w</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>m</m:t></m:r></m:sub></m:sSub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>=</m:t></m:r><m:f><m:fPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:fPr><m:num><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>a</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>m</m:t></m:r></m:sub></m:sSub></m:num><m:den><m:nary><m:naryPr><m:chr m:val=\"∑\"/><m:limLoc m:val=\"undOvr\"/><m:supHide m:val=\"1\"/><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:naryPr><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>j</m:t></m:r></m:sub><m:sup/><m:e><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>a</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>j</m:t></m:r></m:sub></m:sSub></m:e></m:nary></m:den></m:f></m:oMath><w:r><w:tab/><w:t>(1)</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"4813047C\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:tabs><w:tab w:val=\"center\" w:pos=\"2520\"/><w:tab w:val=\"right\" w:pos=\"5040\"/></w:tabs><w:spacing w:before=\"60\" w:after=\"60\"/></w:pPr><w:r><w:tab/></w:r><m:oMath><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>c</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>k</m:t></m:r></m:sub></m:sSub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>=</m:t></m:r><m:f><m:fPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:fPr><m:num><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>n</m:t></m:r></m:num><m:den><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t xml:space=\"preserve\">K </m:t></m:r><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>n</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>k</m:t></m:r></m:sub></m:sSub></m:den></m:f></m:oMath><w:r><w:tab/><w:t>(2)</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"3FDAED17\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:tabs><w:tab w:val=\"center\" w:pos=\"2520\"/><w:tab w:val=\"right\" w:pos=\"5040\"/></w:tabs><w:spacing w:before=\"60\" w:after=\"60\"/></w:pPr><w:r><w:tab/></w:r><m:oMath><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>L=-</m:t></m:r><m:nary><m:naryPr><m:chr m:val=\"∑\"/><m:limLoc m:val=\"undOvr\"/><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:naryPr><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>i=1</m:t></m:r></m:sub><m:sup><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>n</m:t></m:r></m:sup><m:e><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>c</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>yᵢ</m:t></m:r></m:sub></m:sSub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t xml:space=\"preserve\"> log </m:t></m:r><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>p̂</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>yᵢ</m:t></m:r></m:sub></m:sSub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>(</m:t></m:r><m:sSub><m:sSubPr><m:ctrlPr><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr></m:ctrlPr></m:sSubPr><m:e><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>z</m:t></m:r></m:e><m:sub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>i</m:t></m:r></m:sub></m:sSub><m:r><w:rPr><w:rFonts w:ascii=\"Cambria Math\" w:hAnsi=\"Cambria Math\"/></w:rPr><m:t>)</m:t></m:r></m:e></m:nary></m:oMath><w:r><w:tab/><w:t>(3)</w:t></w:r></w:p>"
+],
+"cards": [
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"4BF4CCE2\" w14:textId=\"3F510AD6\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:b/><w:bCs/><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>(a)</w:t></w:r><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t xml:space=\"preserve\"> Age 40, BP 150/100 mmHg, blood sugar 15 mmol/L (270 mg/dL), 98 °F (36.7 °C), 86 bpm</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"0964E747\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t xml:space=\"preserve\">Predicted category: </w:t></w:r><w:r><w:rPr><w:b/><w:bCs/><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>HIGH</w:t></w:r><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>. Why:</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"7F0934DA\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>• Your blood sugar of 15 mmol/L (270 mg/dL) is high (7.8 mmol/L [140 mg/dL] or more); this pushed your result toward higher risk.</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"1F3D99E4\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>• Your systolic BP of 150 mmHg is in the hypertension range (140 mmHg or more); this pushed your result toward higher risk.</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"19457BB3\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>• Your diastolic BP of 100 mmHg is in the hypertension range (90 mmHg or more); this pushed your result toward higher risk.</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"19A73A87\" w14:textId=\"23068515\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:b/><w:bCs/><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>(b)</w:t></w:r><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t xml:space=\"preserve\"> Age 50, BP 140/80 mmHg, blood sugar 6.7 mmol/L (121 mg/dL), 98 °F (36.7 °C), 70 bpm</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"3F7CFEDF\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t xml:space=\"preserve\">Predicted category: </w:t></w:r><w:r><w:rPr><w:b/><w:bCs/><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>HIGH</w:t></w:r><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>. Why:</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"394A82D6\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>• Your systolic BP of 140 mmHg is in the hypertension range (140 mmHg or more); this pushed your result toward higher risk.</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"7A8A0CB4\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>• Your blood sugar of 6.7 mmol/L (121 mg/dL) is normal; this pushed your result toward lower risk.</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"1D1641BD\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t xml:space=\"preserve\">▲ Your age of 50 years is in a higher-risk age group (under 20 or 35+). Please mention it to your doctor. </w:t></w:r><w:r><w:rPr><w:i/><w:iCs/><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t xml:space=\"preserve\">(safety rule; SHAP −0.020)</w:t></w:r></w:p>",
+"<w:p xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\" xmlns:w14=\"http://schemas.microsoft.com/office/word/2010/wordml\" xmlns:wpc=\"http://schemas.microsoft.com/office/word/2010/wordprocessingCanvas\" xmlns:cx=\"http://schemas.microsoft.com/office/drawing/2014/chartex\" xmlns:cx1=\"http://schemas.microsoft.com/office/drawing/2015/9/8/chartex\" xmlns:cx2=\"http://schemas.microsoft.com/office/drawing/2015/10/21/chartex\" xmlns:cx3=\"http://schemas.microsoft.com/office/drawing/2016/5/9/chartex\" xmlns:cx4=\"http://schemas.microsoft.com/office/drawing/2016/5/10/chartex\" xmlns:cx5=\"http://schemas.microsoft.com/office/drawing/2016/5/11/chartex\" xmlns:cx6=\"http://schemas.microsoft.com/office/drawing/2016/5/12/chartex\" xmlns:cx7=\"http://schemas.microsoft.com/office/drawing/2016/5/13/chartex\" xmlns:cx8=\"http://schemas.microsoft.com/office/drawing/2016/5/14/chartex\" xmlns:mc=\"http://schemas.openxmlformats.org/markup-compatibility/2006\" xmlns:aink=\"http://schemas.microsoft.com/office/drawing/2016/ink\" xmlns:am3d=\"http://schemas.microsoft.com/office/drawing/2017/model3d\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:oel=\"http://schemas.microsoft.com/office/2019/extlst\" xmlns:r=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships\" xmlns:m=\"http://schemas.openxmlformats.org/officeDocument/2006/math\" xmlns:v=\"urn:schemas-microsoft-com:vml\" xmlns:wp14=\"http://schemas.microsoft.com/office/word/2010/wordprocessingDrawing\" xmlns:wp=\"http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing\" xmlns:w10=\"urn:schemas-microsoft-com:office:word\" xmlns:w15=\"http://schemas.microsoft.com/office/word/2012/wordml\" xmlns:w16cex=\"http://schemas.microsoft.com/office/word/2018/wordml/cex\" xmlns:w16cid=\"http://schemas.microsoft.com/office/word/2016/wordml/cid\" xmlns:w16=\"http://schemas.microsoft.com/office/word/2018/wordml\" xmlns:w16du=\"http://schemas.microsoft.com/office/word/2023/wordml/word16du\" xmlns:w16sdtdh=\"http://schemas.microsoft.com/office/word/2020/wordml/sdtdatahash\" xmlns:w16sdtfl=\"http://schemas.microsoft.com/office/word/2024/wordml/sdtformatlock\" xmlns:w16se=\"http://schemas.microsoft.com/office/word/2015/wordml/symex\" xmlns:wpg=\"http://schemas.microsoft.com/office/word/2010/wordprocessingGroup\" xmlns:wpi=\"http://schemas.microsoft.com/office/word/2010/wordprocessingInk\" xmlns:wne=\"http://schemas.microsoft.com/office/word/2006/wordml\" xmlns:wps=\"http://schemas.microsoft.com/office/word/2010/wordprocessingShape\" w14:paraId=\"79E4BC4F\" w14:textId=\"77777777\" w:rsidR=\"00F74928\" w:rsidRDefault=\"00F42111\"><w:pPr><w:spacing w:after=\"20\"/></w:pPr><w:r><w:rPr><w:i/><w:iCs/><w:sz w:val=\"15\"/><w:szCs w:val=\"15\"/></w:rPr><w:t>Each card ends: “This is not a diagnosis. Please share these readings with your doctor.”</w:t></w:r></w:p>"
+],
+"references": {
+"1": "World Health Organization, Trends in Maternal Mortality 2000 to 2023: Estimates by WHO, UNICEF, UNFPA, World Bank Group and UNDESA/Population Division. Geneva, Switzerland: WHO, 2025.",
+"2": "A. Malde, V. G. Prabhu, D. Banga, M. Hsieh, C. Renduchintala, and R. Pirrallo, “A machine learning approach for predicting maternal health risks in lower-middle-income countries using sparse data and vital signs,” Future Internet, vol. 17, no. 5, art. 190, 2025, doi: 10.3390/fi17050190.",
+"3": "American College of Obstetricians and Gynecologists, “Gestational hypertension and preeclampsia: ACOG Practice Bulletin No. 222,” Obstet. Gynecol., vol. 135, no. 6, pp. e237–e260, 2020.",
+"4": "M. Ahmed, “Maternal Health Risk,” UCI Machine Learning Repository, doi: 10.24432/C5DP5D.",
+"5": "M. Ahmed, M. A. Kashem, M. Rahman, and S. Khatun, “Review and analysis of risk factor of maternal health in remote area using the Internet of Things (IoT),” in Lecture Notes in Electrical Engineering, vol. 632, 2020, pp. 357–365, doi: 10.1007/978-981-15-2317-5_30.",
+"6": "S. Mondal, A. Nag, A. K. Barman, and M. Karmakar, “Machine learning-based maternal health risk prediction model for IoMT framework,” Int. J. Exp. Res. Rev., vol. 32, pp. 145–159, 2023, doi: 10.52756/ijerr.2023.v32.012.",
+"7": "K. Pavagada and J. Vemuri, “Prediction of maternal health risk factors using machine learning algorithms,” Procedia Comput. Sci., vol. 258, pp. 2713–2722, 2025.",
+"8": "V. Verma, J. T. Pandey, and P. Sharma, “Enhancing maternal health risk prediction: Addressing class imbalance with oversampling and machine learning,” Procedia Comput. Sci., vol. 283, pp. 5536–5546, 2026, doi: 10.1016/j.procs.2026.06.603.",
+"9": "M. M. Uddin and M. R. Karim, “Comparative evaluation of machine learning models for maternal health risk prediction using IoT-based data,” Int. J. Stat. Sci., vol. 25, no. 2, pp. 59–80, 2025, doi: 10.3329/ijss.v25i2.85735.",
+"10": "A. Malde et al., source code for “A machine learning approach for predicting maternal health risks …,” GitHub repository. [Online]. Available: https://github.com/vishnuprabhu93/Machine-Learning-Approach-for-Predicting-Maternal-Health-Risks-Using-Sparse-Data-and-Vital-Signs",
+"11": "A. Garg, K. Tripathi, A. Rani, N. Sethi, and A. Malhotra, “Reassessing maternal health risk prediction: Duplicate-aware validation, label ambiguity, and explainable machine learning,” Int. J. Artif. Intell. Mach. Learn., vol. 6, no. 3, pp. 1011–1022, 2026, doi: 10.51483/IJAIML.6.3.2026.1011-1022.",
+"12": "D. H. Wolpert, “Stacked generalization,” Neural Netw., vol. 5, no. 2, pp. 241–259, 1992.",
+"13": "L. Breiman, “Random forests,” Mach. Learn., vol. 45, no. 1, pp. 5–32, 2001.",
+"14": "T. Chen and C. Guestrin, “XGBoost: A scalable tree boosting system,” in Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Min., 2016, pp. 785–794.",
+"15": "L. Prokhorenkova, G. Gusev, A. Vorobev, A. V. Dorogush, and A. Gulin, “CatBoost: Unbiased boosting with categorical features,” in Advances in Neural Information Processing Systems, vol. 31, 2018.",
+"16": "A. Sandström, J. M. Snowden, M. Bottai, O. Stephansson, and A.-K. Wikström, “Routinely collected antenatal data for longitudinal prediction of preeclampsia in nulliparous women: A population-based study,” Sci. Rep., vol. 11, art. 17973, 2021, doi: 10.1038/s41598-021-97465-3.",
+"17": "S. Li et al., “Improving preeclampsia risk prediction by modeling pregnancy trajectories from routinely collected electronic medical record data,” NPJ Digit. Med., vol. 5, art. 68, 2022.",
+"18": "B. W. Eberhard et al., “Development and validation of an interpretable longitudinal preeclampsia risk prediction using machine learning,” PLOS One, vol. 20, no. 6, art. e0323873, 2025.",
+"19": "Y. C. Lin et al., “A comprehensive and bias-free machine learning approach for risk prediction of preeclampsia with severe features in a nulliparous study cohort,” BMC Pregnancy Childbirth, vol. 24, art. 853, 2024.",
+"20": "I. Marić et al., “Early prediction of preeclampsia via machine learning,” Am. J. Obstet. Gynecol. MFM, vol. 2, no. 2, art. 100100, 2020, doi: 10.1016/j.ajogmf.2020.100100.",
+"21": "S. M. Lundberg and S.-I. Lee, “A unified approach to interpreting model predictions,” in Advances in Neural Information Processing Systems, vol. 30, 2017.",
+"22": "M. T. Ribeiro, S. Singh, and C. Guestrin, “‘Why should I trust you?’: Explaining the predictions of any classifier,” in Proc. 22nd ACM SIGKDD Int. Conf. Knowl. Discov. Data Min., 2016, pp. 1135–1144.",
+"23": "A. Ranjbar, F. Montazeri, S. R. Ghamsari, V. Mehrnoush, N. Roozbeh, and F. Darsareh, “Machine learning models for predicting preeclampsia: A systematic review,” BMC Pregnancy Childbirth, vol. 24, art. 6, 2024.",
+"24": "S. N. Saleh, M. N. Elagamy, Y. N. M. Saleh, and R. A. Osman, “An explainable deep learning-enhanced IoMT model for effective monitoring and reduction of maternal mortality risks,” Future Internet, vol. 16, no. 11, art. 411, 2024, doi: 10.3390/fi16110411.",
+"25": "F. Yesmin, N. Shirmin, and S. S. Bristy, “Bridging the trust gap: Clinician-validated hybrid explainable AI for maternal health risk assessment in Bangladesh,” arXiv preprint arXiv:2601.07866, 2026.",
+"26": "C. Rudin, “Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead,” Nat. Mach. Intell., vol. 1, no. 5, pp. 206–215, 2019.",
+"27": "S. Hooker, D. Erhan, P.-J. Kindermans, and B. Kim, “A benchmark for interpretability methods in deep neural networks,” in Advances in Neural Information Processing Systems, vol. 32, 2019.",
+"28": "S. Kaufman, S. Rosset, C. Perlich, and O. Stitelman, “Leakage in data mining: Formulation, detection, and avoidance,” ACM Trans. Knowl. Discov. Data, vol. 6, no. 4, art. 15, 2012, doi: 10.1145/2382577.2382579.",
+"29": "S. Kapoor and A. Narayanan, “Leakage and the reproducibility crisis in machine-learning-based science,” Patterns, vol. 4, no. 9, art. 100804, 2023.",
+"30": "S. Varma and R. Simon, “Bias in error estimation when using cross-validation for model selection,” BMC Bioinformatics, vol. 7, art. 91, 2006.",
+"31": "G. C. Cawley and N. L. C. Talbot, “On over-fitting in model selection and subsequent selection bias in performance evaluation,” J. Mach. Learn. Res., vol. 11, pp. 2079–2107, 2010.",
+"32": "C. Nadeau and Y. Bengio, “Inference for the generalization error,” Mach. Learn., vol. 52, no. 3, pp. 239–281, 2003, doi: 10.1023/A:1024068626366.",
+"33": "G. S. Collins et al., “TRIPOD+AI statement: Updated guidance for reporting clinical prediction models that use regression or machine learning methods,” BMJ, vol. 385, art. e078378, 2024.",
+"34": "S. Kapoor et al., “REFORMS: Consensus-based recommendations for machine-learning-based science,” Sci. Adv., vol. 10, no. 18, art. eadk3452, 2024, doi: 10.1126/sciadv.adk3452.",
+"35": "K. I. E. Snell et al., “External validation of prognostic models predicting pre-eclampsia: Individual participant data meta-analysis,” BMC Med., vol. 18, art. 302, 2020.",
+"36": "M. U. Mojumdar et al., “Maternal health risk assessment dataset,” Mendeley Data, V1, 2024, doi: 10.17632/p5w98dvbbk.1.",
+"37": "M. U. Mojumdar et al., “Maternal health risk factors dataset: Clinical parameters and insights from rural Bangladesh,” Data Brief, vol. 59, art. 111363, 2025, doi: 10.1016/j.dib.2025.111363.",
+"38": "H. He and E. A. Garcia, “Learning from imbalanced data,” IEEE Trans. Knowl. Data Eng., vol. 21, no. 9, pp. 1263–1284, 2009, doi: 10.1109/TKDE.2008.239.",
+"39": "F. Wilcoxon, “Individual comparisons by ranking methods,” Biometrics Bull., vol. 1, no. 6, pp. 80–83, 1945.",
+"40": "J. C. Platt, “Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods,” in Advances in Large Margin Classifiers. Cambridge, MA, USA: MIT Press, 1999, pp. 61–74.",
+"41": "E. Frank and M. Hall, “A simple approach to ordinal classification,” in Proc. 12th Eur. Conf. Mach. Learn. (ECML), LNCS vol. 2167, 2001, pp. 145–156.",
+"42": "T. G. Dietterich, “Approximate statistical tests for comparing supervised classification learning algorithms,” Neural Comput., vol. 10, no. 7, pp. 1895–1923, 1998.",
+"43": "J. Demšar, “Statistical comparisons of classifiers over multiple data sets,” J. Mach. Learn. Res., vol. 7, pp. 1–30, 2006.",
+"44": "F. Pedregosa et al., “Scikit-learn: Machine learning in Python,” J. Mach. Learn. Res., vol. 12, pp. 2825–2830, 2011.",
+"45": "M. Sundararajan and A. Najmi, “The many Shapley values for model explanation,” in Proc. 37th Int. Conf. Mach. Learn. (ICML), PMLR, vol. 119, pp. 9269–9278, 2020."
+},
+"verified_numbers": [
+"0.001",
+"0.002",
+"0.004",
+"0.005",
+"0.006",
+"0.009",
+"0.01",
+"0.012",
+"0.013",
+"0.014",
+"0.016",
+"0.018",
+"0.02",
+"0.020",
+"0.021",
+"0.023",
+"0.027",
+"0.02778",
+"0.029",
+"0.036",
+"0.0367",
+"0.037",
+"0.039",
+"0.040",
+"0.042",
+"0.043",
+"0.044",
+"0.046",
+"0.047",
+"0.048",
+"0.049",
+"0.05",
+"0.050",
+"0.051",
+"0.052",
+"0.053",
+"0.055",
+"0.056",
+"0.057",
+"0.060",
+"0.061",
+"0.062",
+"0.063",
+"0.064",
+"0.066",
+"0.067",
+"0.068",
+"0.069",
+"0.070",
+"0.071",
+"0.072",
+"0.073",
+"0.076",
+"0.080",
+"0.081",
+"0.082",
+"0.083",
+"0.088",
+"0.09",
+"0.095",
+"0.10",
+"0.107",
+"0.11",
+"0.112",
+"0.113",
+"0.118",
+"0.119",
+"0.120",
+"0.124",
+"0.126",
+"0.131",
+"0.133",
+"0.134",
+"0.135",
+"0.136",
+"0.137",
+"0.138",
+"0.14",
+"0.140",
+"0.143",
+"0.151",
+"0.156",
+"0.157",
+"0.159",
+"0.16",
+"0.160",
+"0.163",
+"0.166",
+"0.169",
+"0.177",
+"0.180",
+"0.186",
+"0.198",
+"0.20",
+"0.206",
+"0.21",
+"0.213",
+"0.215",
+"0.219",
+"0.245",
+"0.258",
+"0.26",
+"0.260",
+"0.262",
+"0.268",
+"0.27",
+"0.273",
+"0.285",
+"0.296",
+"0.30",
+"0.312",
+"0.317",
+"0.321",
+"0.326",
+"0.33",
+"0.339",
+"0.343",
+"0.347",
+"0.348",
+"0.35",
+"0.352",
+"0.353",
+"0.358",
+"0.36",
+"0.361",
+"0.373",
+"0.375",
+"0.380",
+"0.383",
+"0.385",
+"0.387",
+"0.391",
+"0.4",
+"0.40",
+"0.416",
+"0.425",
+"0.430",
+"0.435",
+"0.44",
+"0.472",
+"0.492",
+"0.527",
+"0.53",
+"0.531",
+"0.563",
+"0.573",
+"0.576",
+"0.579",
+"0.58",
+"0.580",
+"0.588",
+"0.6",
+"0.607",
+"0.623",
+"0.627",
+"0.629",
+"0.633",
+"0.637",
+"0.638",
+"0.645",
+"0.646",
+"0.648",
+"0.649",
+"0.651",
+"0.652",
+"0.653",
+"0.654",
+"0.658",
+"0.659",
+"0.662",
+"0.664",
+"0.665",
+"0.666",
+"0.667",
+"0.668",
+"0.670",
+"0.671",
+"0.676",
+"0.678",
+"0.699",
+"0.70",
+"0.705",
+"0.706",
+"0.710",
+"0.715",
+"0.721",
+"0.724",
+"0.726",
+"0.728",
+"0.729",
+"0.733",
+"0.748",
+"0.749",
+"0.752",
+"0.760",
+"0.761",
+"0.764",
+"0.766",
+"0.772",
+"0.777",
+"0.795",
+"0.799",
+"0.80",
+"0.802",
+"0.803",
+"0.804",
+"0.805",
+"0.806",
+"0.807",
+"0.808",
+"0.810",
+"0.811",
+"0.812",
+"0.813",
+"0.814",
+"0.816",
+"0.820",
+"0.821",
+"0.825",
+"0.830",
+"0.85",
+"0.853",
+"0.86",
+"0.871",
+"0.874",
+"0.879",
+"0.881",
+"0.893",
+"0.913",
+"0.922",
+"0.926",
+"0.93",
+"0.930",
+"0.936",
+"0.969",
+"1.172",
+"1.2",
+"1.5",
+"1.8",
+"1.9",
+"10.1007",
+"10.1016",
+"10.1023",
+"10.1038",
+"10.1109",
+"10.1126",
+"10.1145",
+"10.17632",
+"10.24432",
+"10.3329",
+"10.3390",
+"10.51483",
+"10.52756",
+"100.4",
+"13.0",
+"13.3",
+"13.7",
+"15.0",
+"2.5",
+"2.6",
+"21.5",
+"2382577.2382579",
+"26.8",
+"2601.07866",
+"27.4",
+"3.12",
+"3.4",
+"3.5",
+"33.8",
+"35.3",
+"35.5",
+"36.7",
+"57.3",
+"57.6",
+"59.6",
+"6.7",
+"61.5",
+"61.6",
+"63.7",
+"64.6",
+"65.3",
+"65.5",
+"7.8",
+"70.0",
+"72.1",
+"73.9",
+"8.0",
+"80.3",
+"80.8",
+"81.3",
+"82.3",
+"82.7",
+"82.8",
+"84.2",
+"84.7",
+"85.0",
+"85.2",
+"85.4",
+"85.7",
+"86.3",
+"86.7",
+"87.2",
+"87.4",
+"87.8",
+"89.1",
+"92.0",
+"97.5",
+"99.3"
+]
+}
