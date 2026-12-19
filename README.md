@@ -1,6 +1,6 @@
 # Duplicate Leakage, Class-Weighted Stacking and Safe Explanations for Maternal Risk Prediction from Vital Signs: A Reproduction Study
 
-Code, data, notebooks and result files for the manuscript
+Code, data, notebooks and result files for the manuscript.
 
 > L. Singh, B. Bhaskar and D. Tiwari, "Duplicate Leakage, Class-Weighted Stacking and Safe Explanations for Maternal Risk Prediction from Vital Signs: A Reproduction Study", 2026 (not yet peer reviewed). Galgotias University, Greater Noida, India.
 > [PDF](paper/Maternal_Risk_Reproduction_Study.pdf) · [Supplementary Information](paper/Maternal_Risk_Reproduction_Study_Supplementary_Information.pdf) · [TRIPOD+AI checklist](paper/TRIPOD_AI_checklist.docx)
