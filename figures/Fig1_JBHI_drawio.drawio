@@ -1,0 +1,70 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="0wfiHNv59DyU7GCPoMRu" name="Page-1">
+    <mxGraphModel dx="948" dy="630" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="620" pageHeight="660" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="L0" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#D1FAE5;strokeColor=#059669;" value="UCI Maternal Health Risk&lt;br&gt;1,014 records, 6 vital signs" vertex="1">
+          <mxGeometry height="80" width="250" x="40" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="R0" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#EDE9FE;strokeColor=#7C3AED;" value="Reproduce base paper&lt;br&gt;(authors&#39; code, Tables 2-3)" vertex="1">
+          <mxGeometry height="80" width="250" x="330" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="H0" edge="1" parent="1" source="L0" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="R0">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#D1FAE5;strokeColor=#059669;" value="Duplicate audit: 452 unique&lt;br&gt;records, 35 conflicting profiles" vertex="1">
+          <mxGeometry height="80" width="250" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="R1" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#EDE9FE;strokeColor=#7C3AED;" value="Validation: 10-fold;&lt;br&gt;10 × 10 row-level;&lt;br&gt;5 × 5 profile-grouped;&lt;br&gt;Garg et al. protocol (1,014 rows)" vertex="1">
+          <mxGeometry height="80" width="250" x="330" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="H1" edge="1" parent="1" source="L1" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="R1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V1" edge="1" parent="1" source="L0" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="L1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#D1FAE5;strokeColor=#059669;" value="Decision layers: published&lt;br&gt;average, plain stacking,&lt;br&gt;class-weighted reference,&lt;br&gt;tuned threshold" vertex="1">
+          <mxGeometry height="80" width="250" x="40" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="R2" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#EDE9FE;strokeColor=#7C3AED;" value="Baselines: logistic regression,&lt;br&gt;clinical rules A and B;&lt;br&gt;corrected repeated-CV tests" vertex="1">
+          <mxGeometry height="80" width="250" x="330" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="H2" edge="1" parent="1" source="L2" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="R2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V2" edge="1" parent="1" source="L1" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="L2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L3" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#D1FAE5;strokeColor=#059669;" value="Exact SHAP cards for the&lt;br&gt;reference, with safety rule" vertex="1">
+          <mxGeometry height="80" width="250" x="40" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="R3" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;fillColor=#EDE9FE;strokeColor=#7C3AED;" value="Explanation tests: stability,&lt;br&gt;faithfulness, backgrounds&lt;br&gt;(random, normal 40 and 234)" vertex="1">
+          <mxGeometry height="80" width="250" x="330" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="H3" edge="1" parent="1" source="L3" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="R3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V3" edge="1" parent="1" source="L2" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="L3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="L4" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;dashed=1;fillColor=#FFFBEB;strokeColor=#D97706;" value="Related cohort, 900 records&lt;br&gt;(not independent),&lt;br&gt;recalibration" vertex="1">
+          <mxGeometry height="80" width="250" x="40" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="R4" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Helvetica;fontSize=13;fontColor=#1F2937;rounded=1;arcSize=10;strokeWidth=2;dashed=1;fillColor=#FFFBEB;strokeColor=#D97706;" value="Calibration, decision curves;&lt;br&gt;ISS model search&lt;br&gt;(pre-specified rule)" vertex="1">
+          <mxGeometry height="80" width="250" x="330" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="H4" edge="1" parent="1" source="L4" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="R4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="V4" edge="1" parent="1" source="L3" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#475569;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="L4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=11;fontColor=#4B5563;" value="Primary comparison: medium-risk recall, class-weighted reference vs plain stacking, 5 × 5 profile-grouped CV.&lt;br&gt;Dashed boxes: secondary analyses." vertex="1">
+          <mxGeometry height="50" width="540" x="40" y="580" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
