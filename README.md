@@ -40,7 +40,7 @@ differences can still come from other CPUs or library builds. The notebooks also
 
 | Notebook | What it does | Needs | Run time |
 |---|---|---|---|
-| 01_base_paper_original_ensemble | Runs the authors' ensemble; reproduces the published 87.2% accuracy | - | 5-10 min |
+| 01_base_paper_original_ensemble | Runs the authors' ensemble with 10-fold cross-validation; mean accuracy 87.8% (the published 87.2% on a single split is reproduced in notebook 04) | - | 5-10 min |
 | 02_base_paper_original_tuning (optional) | The authors' hyper-parameter search (not used elsewhere) | - | 7 h |
 | 03_reproduce_tables_2_3 | Reproduces Tables 2 and 3 of the base paper | - | 5-10 min |
 | 04_duplicate_leakage | Accuracy before and after removing the 562 duplicates | - | 15-30 min |
