@@ -20,7 +20,7 @@ explanations are.
 | `reproduction/`, `analysis/`, `external_validation/`, `improvement/`, `clinical_constraints/` | Scripts called by notebooks 03-10 |
 | `revision_experiments/` | Scripts called by notebooks 11-17 (one subfolder per experiment) |
 | `reference_results/` | Our saved result files (folds, predictions, SHAP values, summary tables), used to compare your run and to skip the long notebooks |
-| `figures/` | The figures of the papers (Fig. 1, Fig. 3, Figs. S1-S4). Fig. 1 of the JBHI version was drawn in draw.io (`Fig1_JBHI_drawio.drawio`, image `.png`); Fig. 1 of the Journal of Medical Systems version is the same diagram drawn by code (`fig1_workflow_v2.png`) |
+| `figures/` | The figures of the papers (Figs. 1-3, Figs. S1-S4). Fig. 1 of the JBHI version was drawn in draw.io (`Fig1_JBHI_drawio.drawio`, image `.png`); Fig. 1 of the Journal of Medical Systems version is the same diagram drawn by code (`fig1_workflow_v2.png`). Fig. 2 of the JBHI version, the two explanation cards, was also drawn in draw.io (`Fig2_JBHI_drawio.drawio`, image `.png`); the card text comes from notebook 06 |
 | `tools/` | Two helpers: copy the saved results into place, compare your results with them |
 | `proposed/model/` | Notebook 05 saves the fitted reference model here |
 | `requirements.txt` | Exact library versions (Python 3.12) |

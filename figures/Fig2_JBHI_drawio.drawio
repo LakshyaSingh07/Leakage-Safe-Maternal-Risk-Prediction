@@ -1,0 +1,106 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Figure 2 flow" id="0">
+    <mxGraphModel dx="1492" dy="992" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="980" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="f2" parent="1" style="shape=actor;html=1;fillColor=#6E2F4F;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="92" width="80" x="150" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#F6ECE6;strokeColor=#6E2F4F;strokeWidth=2;fontSize=26;" value="&lt;b&gt;(a) Age 40&lt;/b&gt;, BP 150/100 mmHg, blood sugar 15 mmol/L (270 mg/dL), 98 °F (36.7 °C), 86 bpm" vertex="1">
+          <mxGeometry height="190" width="320" x="30" y="146" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;ellipse;fillColor=#6E2F4F;strokeColor=#6E2F4F;fontColor=#FFFFFF;fontSize=26;" value="Predicted category:&lt;br&gt;&lt;b style=&quot;font-size:36px&quot;&gt;HIGH&lt;/b&gt;.&lt;br&gt;Why:" vertex="1">
+          <mxGeometry height="200" width="290" x="430" y="141" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" edge="1" parent="1" source="f3" style="html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#6E2F4F;" target="f4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;shape=note;size=16;fillColor=#FFFFFF;strokeColor=#6E2F4F;fontStyle=2;fontSize=24;spacingRight=8;" value="This is not a diagnosis. Please share the readings with your doctor." vertex="1">
+          <mxGeometry height="78" width="390" x="380" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" edge="1" parent="1" source="f4" style="html=1;endArrow=none;dashed=1;strokeWidth=2;strokeColor=#6E2F4F;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="f6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f8" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#FFFFFF;strokeColor=#C2501A;strokeWidth=2;align=left;spacingLeft=78;spacingRight=10;fontSize=25;" value="Your blood sugar of 15 mmol/L (270 mg/dL) is high (7.8 mmol/L [140 mg/dL] or more); this pushed your result toward higher risk." vertex="1">
+          <mxGeometry height="122" width="620" x="850" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="f9" parent="1" style="shape=singleArrow;direction=north;arrowWidth=0.45;arrowSize=0.45;html=1;fillColor=#C2501A;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="62" width="38" x="876" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="f10" edge="1" parent="1" source="f4" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#C2501A;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="f8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f11" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#FFFFFF;strokeColor=#C2501A;strokeWidth=2;align=left;spacingLeft=78;spacingRight=10;fontSize=25;" value="Your systolic BP of 150 mmHg is in the hypertension range (140 mmHg or more); this pushed your result toward higher risk." vertex="1">
+          <mxGeometry height="122" width="620" x="850" y="185" as="geometry" />
+        </mxCell>
+        <mxCell id="f12" parent="1" style="shape=singleArrow;direction=north;arrowWidth=0.45;arrowSize=0.45;html=1;fillColor=#C2501A;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="62" width="38" x="876" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="f13" edge="1" parent="1" source="f4" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#C2501A;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="f11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f14" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#FFFFFF;strokeColor=#C2501A;strokeWidth=2;align=left;spacingLeft=78;spacingRight=10;fontSize=25;" value="Your diastolic BP of 100 mmHg is in the hypertension range (90 mmHg or more); this pushed your result toward higher risk." vertex="1">
+          <mxGeometry height="122" width="620" x="850" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="f15" parent="1" style="shape=singleArrow;direction=north;arrowWidth=0.45;arrowSize=0.45;html=1;fillColor=#C2501A;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="62" width="38" x="876" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="f16" edge="1" parent="1" source="f4" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#C2501A;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="f14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="sep" edge="1" parent="1" style="html=1;endArrow=none;dashed=1;strokeColor=#B5AFA3;strokeWidth=2;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="490" as="sourcePoint" />
+            <mxPoint x="1470" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="f17" parent="1" style="shape=actor;html=1;fillColor=#4C6136;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="92" width="80" x="150" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="f18" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#F1F0DF;strokeColor=#4C6136;strokeWidth=2;fontSize=26;" value="&lt;b&gt;(b) Age 50&lt;/b&gt;, BP 140/80 mmHg, blood sugar 6.7 mmol/L (121 mg/dL), 98 °F (36.7 °C), 70 bpm" vertex="1">
+          <mxGeometry height="190" width="320" x="30" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="f19" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;ellipse;fillColor=#4C6136;strokeColor=#4C6136;fontColor=#FFFFFF;fontSize=26;" value="Predicted category:&lt;br&gt;&lt;b style=&quot;font-size:36px&quot;&gt;HIGH&lt;/b&gt;.&lt;br&gt;Why:" vertex="1">
+          <mxGeometry height="200" width="290" x="430" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="f20" edge="1" parent="1" source="f18" style="html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#4C6136;" target="f19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f21" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;shape=note;size=16;fillColor=#FFFFFF;strokeColor=#4C6136;fontStyle=2;fontSize=24;spacingRight=8;" value="This is not a diagnosis. Please share the readings with your doctor." vertex="1">
+          <mxGeometry height="78" width="390" x="380" y="862" as="geometry" />
+        </mxCell>
+        <mxCell id="f22" edge="1" parent="1" source="f19" style="html=1;endArrow=none;dashed=1;strokeWidth=2;strokeColor=#4C6136;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="f21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f23" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#FFFFFF;strokeColor=#C2501A;strokeWidth=2;align=left;spacingLeft=78;spacingRight=10;fontSize=25;" value="Your systolic BP of 140 mm Hg puts you in the hypertensive range (140 mm Hg+) which contributed to your higher risk." vertex="1">
+          <mxGeometry height="122" width="620" x="850" y="524" as="geometry" />
+        </mxCell>
+        <mxCell id="f24" parent="1" style="shape=singleArrow;direction=north;arrowWidth=0.45;arrowSize=0.45;html=1;fillColor=#C2501A;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="62" width="38" x="876" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="f25" edge="1" parent="1" source="f19" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#C2501A;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="f23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f26" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#FFFFFF;strokeColor=#2A6DB0;strokeWidth=2;align=left;spacingLeft=78;spacingRight=10;fontSize=25;" value="Your blood sugar of 6.7 mmol/L (121 mg/dL) is normal; this pushed your result toward lower risk." vertex="1">
+          <mxGeometry height="122" width="620" x="850" y="669" as="geometry" />
+        </mxCell>
+        <mxCell id="f27" parent="1" style="shape=singleArrow;direction=south;arrowWidth=0.45;arrowSize=0.45;html=1;fillColor=#2A6DB0;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="62" width="38" x="876" y="699" as="geometry" />
+        </mxCell>
+        <mxCell id="f28" edge="1" parent="1" source="f19" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#2A6DB0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="f26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f29" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Times New Roman;fontColor=#1A1A1A;rounded=0;fillColor=#FBEFC4;strokeColor=#8F6A00;strokeWidth=2;align=left;spacingLeft=78;spacingRight=10;fontSize=25;" value="Your age of 50 years is in a higher-risk age group (under 20 or 35+). Please mention it to your doctor. (safety rule; SHAP −0.020)" vertex="1">
+          <mxGeometry height="122" width="620" x="850" y="814" as="geometry" />
+        </mxCell>
+        <mxCell id="f30" parent="1" style="triangle;direction=north;html=1;fillColor=#8F6A00;strokeColor=none;" value="" vertex="1">
+          <mxGeometry height="46" width="50" x="870" y="852" as="geometry" />
+        </mxCell>
+        <mxCell id="f31" edge="1" parent="1" source="f19" style="html=1;edgeStyle=orthogonalEdgeStyle;curved=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#8F6A00;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="f29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
