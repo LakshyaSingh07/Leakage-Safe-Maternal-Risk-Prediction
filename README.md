@@ -81,5 +81,5 @@ Code: MIT (see `LICENSE`). The datasets and the base paper's code keep their ori
 covered by the MIT licence; their copyright remains with the authors.
 
 ## Contact
-Corresponding authors: Dinesh Tiwari (dineshtiwarimnnit@gmail.com) and Vikash Chandra Sharma (Vikash.cse.iu@gmail.com),
+Corresponding author: Dinesh Tiwari (dineshtiwarimnnit@gmail.com),
 School of Artificial Intelligence, Galgotias University.
