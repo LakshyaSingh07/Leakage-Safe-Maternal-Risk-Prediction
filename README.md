@@ -9,6 +9,8 @@ explanations are.
 
 **This is a methodological study, not a medical device. Do not use the models or explanation cards for clinical decisions.**
 
+Archived release: https://doi.org/10.5281/zenodo.25651647 (Zenodo; this DOI always opens the latest archived version).
+
 ## What is in this folder
 | Folder / file | Content |
 |---|---|
